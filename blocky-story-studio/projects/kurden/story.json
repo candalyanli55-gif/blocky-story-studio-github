@@ -1,0 +1,8083 @@
+{
+ "renderScale": 1.35,
+ "shadowMap": 2048,
+ "audio": "audio/kurden.wav",
+ "names": [
+  "Leyla"
+ ],
+ "sfx": [],
+ "captionText": {
+  "40": "goşt",
+  "41": "û",
+  "42": "birinc",
+  "45": "goşt",
+  "46": "û",
+  "47": "birinc",
+  "50": "goşt",
+  "51": "û",
+  "52": "birinc",
+  "55": "goşt",
+  "56": "û",
+  "57": "birinc",
+  "235": "goşt",
+  "236": "û",
+  "237": "birinc",
+  "109": "çawa",
+  "110": "yî",
+  "111": "apo",
+  "141": "çawa",
+  "142": "yî",
+  "143": "apo",
+  "144": "çawa",
+  "145": "yî",
+  "146": "apo",
+  "167": "çawa",
+  "168": "yî",
+  "169": "apo",
+  "116": "ez",
+  "117": "baş",
+  "118": "im",
+  "119": "apo"
+ },
+ "headlines": [
+  {
+   "text": "JEDER IST KURDE",
+   "word": 2,
+   "until": 6,
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "NUR ICH NICHT",
+   "word": 6,
+   "until": 9,
+   "color": "#F7E23C"
+  },
+  {
+   "text": "PROTOTYP: KURDE",
+   "word": 16,
+   "until": 26,
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "1. BÄRTE",
+   "word": 26,
+   "until": 28,
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "13 JAHRE",
+   "word": 31,
+   "until": 32,
+   "color": "#FF9A2E"
+  },
+  {
+   "text": "MEHR BART ALS OPA",
+   "word": 34,
+   "until": 39,
+   "color": "#F7E23C"
+  },
+  {
+   "text": "2. GOŞT Û BIRINC",
+   "word": 39,
+   "until": 43,
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "FRÜHSTÜCK",
+   "word": 44,
+   "until": 48,
+   "color": "#7CE07A"
+  },
+  {
+   "text": "MITTAG",
+   "word": 49,
+   "until": 53,
+   "color": "#F7E23C"
+  },
+  {
+   "text": "ABENDESSEN?",
+   "word": 54,
+   "until": 55,
+   "color": "#FF9A2E"
+  },
+  {
+   "text": "GOŞT Û BIRINC",
+   "word": 55,
+   "until": 58,
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "3. HOCHZEITEN",
+   "word": 58,
+   "until": 60,
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "JEDEN TAG",
+   "word": 60,
+   "until": 63,
+   "color": "#F7E23C"
+  },
+  {
+   "text": "„EIN COUSIN“",
+   "word": 67,
+   "until": 69,
+   "color": "#FF9A2E"
+  },
+  {
+   "text": "4. ARTEN VON KURDEN",
+   "word": 69,
+   "until": 76,
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "GROSSE",
+   "word": 76,
+   "until": 77,
+   "color": "#F7E23C"
+  },
+  {
+   "text": "KLEINE",
+   "word": 77,
+   "until": 78,
+   "color": "#7CE07A"
+  },
+  {
+   "text": "BLONDHAARIGE",
+   "word": 78,
+   "until": 79,
+   "color": "#F7E23C"
+  },
+  {
+   "text": "DUNKELHAARIGE",
+   "word": 79,
+   "until": 80,
+   "color": "#FF9A2E"
+  },
+  {
+   "text": "UND ICH?",
+   "word": 80,
+   "until": 85,
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "JEDER KENNT JEDEN",
+   "word": 94,
+   "until": 98,
+   "color": "#F7E23C"
+  },
+  {
+   "text": "ÇAWA YÎ, APO?",
+   "word": 109,
+   "until": 112,
+   "color": "#7CE07A"
+  },
+  {
+   "text": "EZ BAŞ IM, APO.",
+   "word": 116,
+   "until": 120,
+   "color": "#F7E23C"
+  },
+  {
+   "text": "NOCH NIE GESEHEN",
+   "word": 124,
+   "until": 128,
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "DIE GANZE NACHT",
+   "word": 131,
+   "until": 137,
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "AUFGEMALT",
+   "word": 139,
+   "until": 141,
+   "color": "#FF9A2E"
+  },
+  {
+   "text": "ÇAWA YÎ, APO?",
+   "word": 141,
+   "until": 147,
+   "color": "#7CE07A"
+  },
+  {
+   "text": "AM NÄCHSTEN MORGEN",
+   "word": 147,
+   "until": 153,
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "ÇAYXANE",
+   "word": 155,
+   "until": 157,
+   "color": "#7CE07A"
+  },
+  {
+   "text": "RIESIG",
+   "word": 158,
+   "until": 162,
+   "color": "#FF9A2E"
+  },
+  {
+   "text": "ÇAWA YÎ, APO?",
+   "word": 167,
+   "until": 170,
+   "color": "#7CE07A"
+  },
+  {
+   "text": "STILLE",
+   "word": 178,
+   "until": 180,
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "SOHN VON LEYLA?!",
+   "word": 197,
+   "until": 200,
+   "color": "#FF9A2E"
+  },
+  {
+   "text": "MEINE MUTTER",
+   "word": 202,
+   "until": 204,
+   "color": "#F7E23C"
+  },
+  {
+   "text": "COUSIN VOM COUSIN",
+   "word": 206,
+   "until": 211,
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "DIE GANZE ZEIT KURDE",
+   "word": 213,
+   "until": 217,
+   "color": "#F7E23C"
+  },
+  {
+   "text": "1000 COUSINS",
+   "word": 225,
+   "until": 227,
+   "color": "#F7E23C"
+  },
+  {
+   "text": "JEDEN TAG HOCHZEIT",
+   "word": 228,
+   "until": 231,
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "3× GOŞT Û BIRINC",
+   "word": 232,
+   "until": 238,
+   "color": "#FF9A2E"
+  },
+  {
+   "text": "AUFGEMALT",
+   "word": 243,
+   "until": 244,
+   "color": "#FF9A2E"
+  },
+  {
+   "text": "WELCHES LAND?",
+   "word": 245,
+   "color": "#F7E23C",
+   "frames": 90
+  }
+ ],
+ "shots": [
+  {
+   "id": "01_stadt",
+   "cue": 0,
+   "set": "kurdTown",
+   "look": "BRIGHT_TOWN",
+   "actors": [],
+   "camera": {
+    "fov": 50,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       0,
+       46,
+       60
+      ],
+      "target": [
+       0,
+       0,
+       -60
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       0,
+       30,
+       40
+      ],
+      "target": [
+       0,
+       2,
+       -50
+      ],
+      "ease": "easeOutQuad"
+     }
+    ]
+   },
+   "setParams": {
+    "teahouse": {
+     "side": "left",
+     "tables": 2
+    }
+   },
+   "crowds": [
+    {
+     "palette": "kurd",
+     "count": 90,
+     "area": [
+      -15,
+      -170,
+      15,
+      -10
+     ],
+     "facing": 0,
+     "seed": 3,
+     "beards": 0.6,
+     "mood": "calm",
+     "walk": 0.6,
+     "bothWays": true
+    },
+    {
+     "palette": "kurd",
+     "count": 30,
+     "area": [
+      -16,
+      -10,
+      -9.5,
+      30
+     ],
+     "facing": 90,
+     "seed": 4,
+     "beards": 0.55,
+     "mood": "calm",
+     "walk": 0.4,
+     "bothWays": true
+    }
+   ],
+   "sfx": [
+    {
+     "type": "transition",
+     "at": 0,
+     "gain": -4
+    }
+   ],
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     -50
+    ],
+    "extent": 90
+   },
+   "motionBlur": "off"
+  },
+  {
+   "id": "02_nur_ich",
+   "cue": 6,
+   "set": "kurdTown",
+   "look": "BRIGHT_TOWN",
+   "actors": [
+    {
+     "character": "erzaehler",
+     "pos": [
+      0,
+      0
+     ],
+     "yaw": 0,
+     "faces": [
+      {
+       "f": 0,
+       "v": "blank"
+      },
+      {
+       "word": 8,
+       "v": "nervous"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "shrugOut",
+       "word": 8
+      }
+     ]
+    },
+    {
+     "character": "dunkel",
+     "pos": [
+      -4.5,
+      -6
+     ],
+     "yaw": 30,
+     "faces": [
+      {
+       "f": 0,
+       "v": "happyArcs"
+      },
+      {
+       "f": 14,
+       "v": "neutralTalk"
+      }
+     ]
+    },
+    {
+     "character": "gross",
+     "pos": [
+      5,
+      -7
+     ],
+     "yaw": -25,
+     "faces": [
+      {
+       "f": 0,
+       "v": "dotSmile"
+      },
+      {
+       "f": 10,
+       "v": "happyArcs"
+      }
+     ],
+     "scale": 1.3
+    }
+   ],
+   "camera": {
+    "fov": 47,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       0,
+       5.2,
+       14
+      ],
+      "target": [
+       0,
+       4.1,
+       0
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       0.0,
+       4.98,
+       11.2
+      ],
+      "target": [
+       0,
+       4.1,
+       0
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "crowds": [
+    {
+     "palette": "kurd",
+     "count": 23,
+     "area": [
+      -16,
+      -90,
+      -9.5,
+      -14
+     ],
+     "facing": 90,
+     "seed": 6,
+     "beards": 0.55,
+     "mood": "calm",
+     "walk": 0.5,
+     "bothWays": true,
+     "walkDir": 0
+    },
+    {
+     "palette": "kurd",
+     "count": 23,
+     "area": [
+      9.5,
+      -90,
+      16,
+      -14
+     ],
+     "facing": -90,
+     "seed": 7,
+     "beards": 0.55,
+     "mood": "calm",
+     "walk": 0.5,
+     "bothWays": true,
+     "walkDir": 0
+    }
+   ],
+   "sfx": [
+    {
+     "type": "pop_c",
+     "word": 7,
+     "gain": -2
+    }
+   ],
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     0
+    ],
+    "extent": 40
+   },
+   "motionBlur": "off"
+  },
+  {
+   "id": "03_will",
+   "cue": 9,
+   "set": "kurdTown",
+   "look": "BRIGHT_TOWN",
+   "actors": [
+    {
+     "character": "erzaehler",
+     "pos": [
+      0,
+      0
+     ],
+     "yaw": 0,
+     "faces": [
+      {
+       "f": 0,
+       "v": "neutralTalk"
+      },
+      {
+       "word": 12,
+       "v": "angryTalk"
+      },
+      {
+       "word": 14,
+       "v": "bigHappy"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "handUpQuick",
+       "word": 12
+      }
+     ],
+     "talk": [
+      9,
+      15
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 40,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       0.8,
+       4.9,
+       8.2
+      ],
+      "target": [
+       0,
+       3.5500000000000003,
+       0
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       0.744,
+       4.806,
+       7.626
+      ],
+      "target": [
+       0,
+       3.5500000000000003,
+       0
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "crowds": [
+    {
+     "palette": "kurd",
+     "count": 23,
+     "area": [
+      -16,
+      -90,
+      -9.5,
+      -14
+     ],
+     "facing": 90,
+     "seed": 7,
+     "beards": 0.55,
+     "mood": "calm",
+     "walk": 0.5,
+     "bothWays": true,
+     "walkDir": 0
+    },
+    {
+     "palette": "kurd",
+     "count": 23,
+     "area": [
+      9.5,
+      -90,
+      16,
+      -14
+     ],
+     "facing": -90,
+     "seed": 8,
+     "beards": 0.55,
+     "mood": "calm",
+     "walk": 0.5,
+     "bothWays": true,
+     "walkDir": 0
+    }
+   ],
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     0
+    ],
+    "extent": 40
+   },
+   "motionBlur": "off"
+  },
+  {
+   "id": "04_schaue",
+   "cue": 16,
+   "set": "kurdTown",
+   "look": "BRIGHT_TOWN",
+   "actors": [
+    {
+     "character": "erzaehler",
+     "pos": [
+      -7.6,
+      26
+     ],
+     "yaw": -150,
+     "faces": [
+      {
+       "f": 0,
+       "v": "neutralTalk"
+      },
+      {
+       "word": 20,
+       "v": "smug"
+      }
+     ],
+     "look": [
+      0.04,
+      0
+     ]
+    },
+    {
+     "character": "onkel",
+     "pos": [
+      -12.6,
+      19.1
+     ],
+     "yaw": 90,
+     "faces": [
+      {
+       "f": 0,
+       "v": "happyArcs"
+      },
+      {
+       "f": 20,
+       "v": "neutralTalk"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "sit",
+       "at": -60
+      },
+      {
+       "clip": "sipTea",
+       "at": 18
+      }
+     ],
+     "prop": "teaGlass",
+     "scale": 1.3
+    },
+    {
+     "character": "opa",
+     "pos": [
+      -14.87,
+      15.23
+     ],
+     "yaw": 61,
+     "faces": [
+      {
+       "f": 0,
+       "v": "neutralTalk"
+      },
+      {
+       "f": 24,
+       "v": "laugh"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "sit",
+       "at": -60
+      }
+     ],
+     "talk": [
+      16,
+      25
+     ]
+    },
+    {
+     "character": "gross",
+     "pos": [
+      -12.6,
+      12.1
+     ],
+     "yaw": 90,
+     "faces": [
+      {
+       "f": 0,
+       "v": "dotSmile"
+      },
+      {
+       "f": 30,
+       "v": "happyArcs"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "sit",
+       "at": -60
+      }
+     ],
+     "prop": "teaGlass"
+    }
+   ],
+   "camera": {
+    "fov": 47,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       -3.2,
+       5.0,
+       31
+      ],
+      "target": [
+       -11.5,
+       4.3,
+       16
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       -4.528,
+       4.888,
+       28.6
+      ],
+      "target": [
+       -11.5,
+       4.3,
+       16
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "setParams": {
+    "teahouse": {
+     "side": "left",
+     "tables": 2
+    }
+   },
+   "sfx": [
+    {
+     "type": "whoosh_quick",
+     "at": 2,
+     "gain": -4
+    }
+   ],
+   "shadow": {
+    "focus": [
+     -11,
+     0,
+     18
+    ],
+    "extent": 26
+   },
+   "motionBlur": "off"
+  },
+  {
+   "id": "05_baerte",
+   "cue": 26,
+   "set": "kurdTown",
+   "look": "BRIGHT_TOWN",
+   "actors": [
+    {
+     "character": "dunkel",
+     "pos": [
+      -4.5,
+      0
+     ],
+     "yaw": 0,
+     "faces": [
+      {
+       "f": 0,
+       "v": "smug"
+      },
+      {
+       "word": 27,
+       "v": "happyArcs"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "strokeBeard",
+       "word": 27
+      }
+     ]
+    },
+    {
+     "character": "tanzD",
+     "pos": [
+      0,
+      -0.5
+     ],
+     "yaw": 0,
+     "faces": [
+      {
+       "f": 0,
+       "v": "neutralTalk"
+      },
+      {
+       "word": 27,
+       "v": "smug"
+      }
+     ]
+    },
+    {
+     "character": "onkel",
+     "pos": [
+      4.6,
+      0
+     ],
+     "yaw": 0,
+     "faces": [
+      {
+       "f": 0,
+       "v": "blank"
+      },
+      {
+       "word": 27,
+       "v": "smug"
+      }
+     ],
+     "scale": 1.15
+    }
+   ],
+   "camera": {
+    "fov": 42,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       -5,
+       5.4,
+       11.5
+      ],
+      "target": [
+       -4.5,
+       4.6,
+       0
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       4,
+       5.6,
+       11.0
+      ],
+      "target": [
+       4.6,
+       4.9,
+       0
+      ],
+      "ease": "easeInOutQuad"
+     }
+    ]
+   },
+   "crowds": [
+    {
+     "palette": "kurd",
+     "count": 23,
+     "area": [
+      -16,
+      -90,
+      -9.5,
+      -14
+     ],
+     "facing": 90,
+     "seed": 9,
+     "beards": 0.55,
+     "mood": "calm",
+     "walk": 0.3,
+     "bothWays": true,
+     "walkDir": 0
+    },
+    {
+     "palette": "kurd",
+     "count": 23,
+     "area": [
+      9.5,
+      -90,
+      16,
+      -14
+     ],
+     "facing": -90,
+     "seed": 10,
+     "beards": 0.55,
+     "mood": "calm",
+     "walk": 0.3,
+     "bothWays": true,
+     "walkDir": 0
+    }
+   ],
+   "sfx": [
+    {
+     "type": "whoosh_air",
+     "at": 0,
+     "gain": -5
+    },
+    {
+     "type": "pop_b",
+     "word": 27,
+     "gain": -2
+    }
+   ],
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     0
+    ],
+    "extent": 40
+   },
+   "motionBlur": "off"
+  },
+  {
+   "id": "06_nachbar",
+   "cue": 28,
+   "set": "kurdTown",
+   "look": "BRIGHT_TOWN",
+   "actors": [
+    {
+     "character": "nachbar",
+     "pos": [
+      0,
+      0
+     ],
+     "yaw": 0,
+     "faces": [
+      {
+       "f": 0,
+       "v": "bigHappy"
+      },
+      {
+       "word": 31,
+       "v": "smug"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "wave",
+       "word": 29
+      }
+     ],
+     "scale": 0.85
+    }
+   ],
+   "camera": {
+    "fov": 42,
+    "keys": [
+     {
+      "f": -1,
+      "pos": [
+       0.8,
+       4.6,
+       8.2
+      ],
+      "target": [
+       -8,
+       4.0,
+       0
+      ]
+     },
+     {
+      "f": 4,
+      "pos": [
+       0.8,
+       4.6,
+       8.2
+      ],
+      "target": [
+       0,
+       4.0,
+       0
+      ],
+      "ease": "easeOutCubic"
+     },
+     {
+      "u": 1,
+      "pos": [
+       0.72,
+       4.54,
+       7.38
+      ],
+      "target": [
+       0,
+       4.0,
+       0
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "crowds": [
+    {
+     "palette": "kurd",
+     "count": 23,
+     "area": [
+      -16,
+      -90,
+      -9.5,
+      -14
+     ],
+     "facing": 90,
+     "seed": 11,
+     "beards": 0.55,
+     "mood": "calm",
+     "walk": 0.4,
+     "bothWays": true,
+     "walkDir": 0
+    },
+    {
+     "palette": "kurd",
+     "count": 23,
+     "area": [
+      9.5,
+      -90,
+      16,
+      -14
+     ],
+     "facing": -90,
+     "seed": 12,
+     "beards": 0.55,
+     "mood": "calm",
+     "walk": 0.4,
+     "bothWays": true,
+     "walkDir": 0
+    }
+   ],
+   "vfx": [
+    {
+     "type": "props",
+     "items": [
+      {
+       "shape": "box",
+       "pos": [
+        0,
+        2.9,
+        -0.75
+       ],
+       "size": [
+        1.6,
+        1.8,
+        0.7
+       ],
+       "color": "#3a6ab8"
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "type": "whoosh_short",
+     "at": 0
+    },
+    {
+     "type": "pop_soft",
+     "word": 31,
+     "gain": -2
+    }
+   ],
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     0
+    ],
+    "extent": 40
+   },
+   "motionBlur": [
+    [
+     0,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "07_opa",
+   "cue": 32,
+   "set": "kurdTown",
+   "look": "BRIGHT_TOWN",
+   "actors": [
+    {
+     "character": "nachbar",
+     "pos": [
+      -2.4,
+      0
+     ],
+     "yaw": 20,
+     "faces": [
+      {
+       "f": 0,
+       "v": "smug"
+      },
+      {
+       "word": 35,
+       "v": "happyArcs"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "strokeBeard",
+       "word": 34
+      }
+     ],
+     "scale": 0.85
+    },
+    {
+     "character": "opa",
+     "pos": [
+      2.4,
+      0.3
+     ],
+     "yaw": -30,
+     "faces": [
+      {
+       "f": 0,
+       "v": "neutralTalk"
+      },
+      {
+       "word": 36,
+       "v": "hollowShock"
+      }
+     ],
+     "look": [
+      -0.04,
+      0.01
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 47,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       0.4,
+       5.0,
+       11.5
+      ],
+      "target": [
+       0,
+       4.1,
+       0
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       0.328,
+       4.838,
+       9.43
+      ],
+      "target": [
+       0,
+       4.1,
+       0
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "crowds": [
+    {
+     "palette": "kurd",
+     "count": 23,
+     "area": [
+      -16,
+      -90,
+      -9.5,
+      -14
+     ],
+     "facing": 90,
+     "seed": 12,
+     "beards": 0.55,
+     "mood": "calm",
+     "walk": 0.4,
+     "bothWays": true,
+     "walkDir": 0
+    },
+    {
+     "palette": "kurd",
+     "count": 23,
+     "area": [
+      9.5,
+      -90,
+      16,
+      -14
+     ],
+     "facing": -90,
+     "seed": 13,
+     "beards": 0.55,
+     "mood": "calm",
+     "walk": 0.4,
+     "bothWays": true,
+     "walkDir": 0
+    }
+   ],
+   "sfx": [
+    {
+     "type": "bell_pop",
+     "word": 38,
+     "gain": -2
+    }
+   ],
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     0
+    ],
+    "extent": 40
+   },
+   "motionBlur": "off"
+  },
+  {
+   "id": "08_goscht",
+   "cue": 39,
+   "set": "kitchen",
+   "look": "INTERIOR_NEUTRAL",
+   "actors": [],
+   "camera": {
+    "fov": 40,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       -4.2,
+       6.2,
+       1.6
+      ],
+      "target": [
+       -6.4,
+       3.4,
+       -3.0
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       -4.64,
+       5.64,
+       0.68
+      ],
+      "target": [
+       -6.4,
+       3.4,
+       -3.0
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "setParams": {
+    "chairs": [],
+    "table": {
+     "x": -6.3,
+     "z": -3.0,
+     "yaw": 0,
+     "length": 12,
+     "width": 2.6,
+     "height": 2.9
+    }
+   },
+   "vfx": [
+    {
+     "type": "props",
+     "items": [
+      {
+       "shape": "cyl",
+       "pos": [
+        -6.4,
+        3.07,
+        -3.0
+       ],
+       "size": [
+        1.3299999999999998,
+        0.12,
+        1.19
+       ],
+       "color": "#f6f4ee",
+       "rough": 0.4,
+       "appear": 41
+      },
+      {
+       "shape": "dome",
+       "pos": [
+        -6.4,
+        3.12,
+        -3.0
+       ],
+       "size": [
+        1.008,
+        0.77
+       ],
+       "color": "#f4ead0",
+       "appear": 41
+      },
+      {
+       "shape": "box",
+       "pos": [
+        -6.050000000000001,
+        3.6965,
+        -2.88
+       ],
+       "size": [
+        0.44799999999999995,
+        0.27999999999999997,
+        0.364
+       ],
+       "color": "#7a3e22",
+       "rotY": 20,
+       "appear": 41
+      },
+      {
+       "shape": "box",
+       "pos": [
+        -6.708,
+        3.54,
+        -3.1
+       ],
+       "size": [
+        0.42,
+        0.27999999999999997,
+        0.33599999999999997
+       ],
+       "color": "#8a4a28",
+       "rotY": -15,
+       "appear": 41
+      },
+      {
+       "shape": "box",
+       "pos": [
+        -6.380000000000001,
+        3.7520000000000002,
+        -3.05
+       ],
+       "size": [
+        0.392,
+        0.252,
+        0.33599999999999997
+       ],
+       "color": "#6a3418",
+       "rotY": 40,
+       "appear": 41
+      }
+     ]
+    },
+    {
+     "type": "steam",
+     "pos": [
+      -6.4,
+      4.0,
+      -3.0
+     ],
+     "count": 20,
+     "spread": 0.5,
+     "rise": 0.03,
+     "size": 0.4,
+     "opacity": 0.35
+    }
+   ],
+   "sfx": [
+    {
+     "type": "transition",
+     "at": 0,
+     "gain": -4
+    },
+    {
+     "type": "bell_pop",
+     "word": 40,
+     "gain": -2
+    }
+   ],
+   "shadow": {
+    "focus": [
+     -6,
+     2,
+     -3
+    ],
+    "extent": 12
+   },
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#f2ebe2",
+      "ground": "#8a7a6a",
+      "intensity": 2.0
+     },
+     "key": {
+      "color": "#fff4e2",
+      "intensity": 1.9,
+      "from": [
+       0.5,
+       0.8,
+       0.7
+      ],
+      "shadow": true
+     }
+    }
+   },
+   "motionBlur": "off"
+  },
+  {
+   "id": "09_fruehstueck",
+   "cue": 43,
+   "set": "kitchen",
+   "look": "INTERIOR_NEUTRAL",
+   "actors": [
+    {
+     "character": "nachbar",
+     "pos": [
+      -8.5,
+      -6.0
+     ],
+     "yaw": 0,
+     "faces": [
+      {
+       "f": 0,
+       "v": "bigHappy"
+      },
+      {
+       "word": 45,
+       "v": "happyArcs"
+      }
+     ],
+     "scale": 0.85
+    },
+    {
+     "character": "opa",
+     "pos": [
+      -4.2,
+      -6.0
+     ],
+     "yaw": 0,
+     "faces": [
+      {
+       "f": 0,
+       "v": "neutralTalk"
+      },
+      {
+       "word": 46,
+       "v": "laugh"
+      }
+     ],
+     "talk": [
+      43,
+      44
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 47,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       -6.2,
+       6.0,
+       7.5
+      ],
+      "target": [
+       -6.3,
+       4.0,
+       -4.5
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       -6.215,
+       5.7,
+       5.7
+      ],
+      "target": [
+       -6.3,
+       4.0,
+       -4.5
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "setParams": {
+    "chairs": [],
+    "table": {
+     "x": -6.3,
+     "z": -3.0,
+     "yaw": 0,
+     "length": 12,
+     "width": 2.6,
+     "height": 2.9
+    }
+   },
+   "vfx": [
+    {
+     "type": "props",
+     "items": [
+      {
+       "shape": "cyl",
+       "pos": [
+        -8.5,
+        3.07,
+        -3.0
+       ],
+       "size": [
+        0.95,
+        0.12,
+        0.85
+       ],
+       "color": "#f6f4ee",
+       "rough": 0.4,
+       "appear": 19
+      },
+      {
+       "shape": "dome",
+       "pos": [
+        -8.5,
+        3.12,
+        -3.0
+       ],
+       "size": [
+        0.72,
+        0.55
+       ],
+       "color": "#f4ead0",
+       "appear": 19
+      },
+      {
+       "shape": "box",
+       "pos": [
+        -8.25,
+        3.55,
+        -2.88
+       ],
+       "size": [
+        0.32,
+        0.2,
+        0.26
+       ],
+       "color": "#7a3e22",
+       "rotY": 20,
+       "appear": 19
+      },
+      {
+       "shape": "box",
+       "pos": [
+        -8.72,
+        3.5,
+        -3.1
+       ],
+       "size": [
+        0.3,
+        0.2,
+        0.24
+       ],
+       "color": "#8a4a28",
+       "rotY": -15,
+       "appear": 19
+      },
+      {
+       "shape": "box",
+       "pos": [
+        -8.48,
+        3.68,
+        -3.05
+       ],
+       "size": [
+        0.28,
+        0.18,
+        0.24
+       ],
+       "color": "#6a3418",
+       "rotY": 40,
+       "appear": 19
+      },
+      {
+       "shape": "cyl",
+       "pos": [
+        -4.2,
+        3.07,
+        -3.0
+       ],
+       "size": [
+        0.95,
+        0.12,
+        0.85
+       ],
+       "color": "#f6f4ee",
+       "rough": 0.4,
+       "appear": 21
+      },
+      {
+       "shape": "dome",
+       "pos": [
+        -4.2,
+        3.12,
+        -3.0
+       ],
+       "size": [
+        0.72,
+        0.55
+       ],
+       "color": "#f4ead0",
+       "appear": 21
+      },
+      {
+       "shape": "box",
+       "pos": [
+        -3.95,
+        3.55,
+        -2.88
+       ],
+       "size": [
+        0.32,
+        0.2,
+        0.26
+       ],
+       "color": "#7a3e22",
+       "rotY": 20,
+       "appear": 21
+      },
+      {
+       "shape": "box",
+       "pos": [
+        -4.42,
+        3.5,
+        -3.1
+       ],
+       "size": [
+        0.3,
+        0.2,
+        0.24
+       ],
+       "color": "#8a4a28",
+       "rotY": -15,
+       "appear": 21
+      },
+      {
+       "shape": "box",
+       "pos": [
+        -4.180000000000001,
+        3.68,
+        -3.05
+       ],
+       "size": [
+        0.28,
+        0.18,
+        0.24
+       ],
+       "color": "#6a3418",
+       "rotY": 40,
+       "appear": 21
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "type": "pop_soft_in",
+     "word": 45,
+     "gain": -2
+    }
+   ],
+   "shadow": {
+    "focus": [
+     -6,
+     2,
+     -4
+    ],
+    "extent": 14
+   },
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#f2ebe2",
+      "ground": "#8a7a6a",
+      "intensity": 2.0
+     },
+     "key": {
+      "color": "#fff4e2",
+      "intensity": 1.9,
+      "from": [
+       0.5,
+       0.8,
+       0.7
+      ],
+      "shadow": true
+     }
+    }
+   },
+   "motionBlur": "off"
+  },
+  {
+   "id": "10_mittag",
+   "cue": 48,
+   "set": "kitchen",
+   "look": "INTERIOR_NEUTRAL",
+   "actors": [
+    {
+     "character": "nachbar",
+     "pos": [
+      -10,
+      -6.0
+     ],
+     "yaw": 10,
+     "faces": [
+      {
+       "f": 0,
+       "v": "happyArcs"
+      },
+      {
+       "word": 50,
+       "v": "bigHappy"
+      }
+     ],
+     "scale": 0.85
+    },
+    {
+     "character": "opa",
+     "pos": [
+      -6.3,
+      -6.0
+     ],
+     "yaw": 0,
+     "faces": [
+      {
+       "f": 0,
+       "v": "laugh"
+      },
+      {
+       "word": 51,
+       "v": "neutralTalk"
+      }
+     ]
+    },
+    {
+     "character": "gross",
+     "pos": [
+      -2.4,
+      -6.0
+     ],
+     "yaw": -10,
+     "faces": [
+      {
+       "f": 0,
+       "v": "dotSmile"
+      },
+      {
+       "word": 50,
+       "v": "bigHappy"
+      }
+     ],
+     "scale": 1.15
+    }
+   ],
+   "camera": {
+    "fov": 47,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       -6.2,
+       6.4,
+       9.0
+      ],
+      "target": [
+       -6.3,
+       4.0,
+       -4.5
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       -4.718,
+       5.968,
+       6.57
+      ],
+      "target": [
+       -6.3,
+       4.0,
+       -4.5
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "setParams": {
+    "chairs": [],
+    "table": {
+     "x": -6.3,
+     "z": -3.0,
+     "yaw": 0,
+     "length": 12,
+     "width": 2.6,
+     "height": 2.9
+    }
+   },
+   "vfx": [
+    {
+     "type": "props",
+     "items": [
+      {
+       "shape": "cyl",
+       "pos": [
+        -10,
+        3.07,
+        -3.0
+       ],
+       "size": [
+        1.14,
+        0.12,
+        1.02
+       ],
+       "color": "#f6f4ee",
+       "rough": 0.4
+      },
+      {
+       "shape": "dome",
+       "pos": [
+        -10,
+        3.12,
+        -3.0
+       ],
+       "size": [
+        0.864,
+        0.66
+       ],
+       "color": "#f4ead0"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        -9.7,
+        3.6765,
+        -2.88
+       ],
+       "size": [
+        0.384,
+        0.24,
+        0.312
+       ],
+       "color": "#7a3e22",
+       "rotY": 20
+      },
+      {
+       "shape": "box",
+       "pos": [
+        -10.264,
+        3.52,
+        -3.1
+       ],
+       "size": [
+        0.36,
+        0.24,
+        0.288
+       ],
+       "color": "#8a4a28",
+       "rotY": -15
+      },
+      {
+       "shape": "box",
+       "pos": [
+        -9.98,
+        3.716,
+        -3.05
+       ],
+       "size": [
+        0.336,
+        0.216,
+        0.288
+       ],
+       "color": "#6a3418",
+       "rotY": 40
+      },
+      {
+       "shape": "cyl",
+       "pos": [
+        -6.3,
+        3.07,
+        -3.0
+       ],
+       "size": [
+        1.2349999999999999,
+        0.12,
+        1.105
+       ],
+       "color": "#f6f4ee",
+       "rough": 0.4,
+       "appear": 18
+      },
+      {
+       "shape": "dome",
+       "pos": [
+        -6.3,
+        3.12,
+        -3.0
+       ],
+       "size": [
+        0.9359999999999999,
+        0.7150000000000001
+       ],
+       "color": "#f4ead0",
+       "appear": 18
+      },
+      {
+       "shape": "box",
+       "pos": [
+        -5.975,
+        3.6864999999999997,
+        -2.88
+       ],
+       "size": [
+        0.41600000000000004,
+        0.26,
+        0.338
+       ],
+       "color": "#7a3e22",
+       "rotY": 20,
+       "appear": 18
+      },
+      {
+       "shape": "box",
+       "pos": [
+        -6.586,
+        3.53,
+        -3.1
+       ],
+       "size": [
+        0.39,
+        0.26,
+        0.312
+       ],
+       "color": "#8a4a28",
+       "rotY": -15,
+       "appear": 18
+      },
+      {
+       "shape": "box",
+       "pos": [
+        -6.28,
+        3.734,
+        -3.05
+       ],
+       "size": [
+        0.36400000000000005,
+        0.23399999999999999,
+        0.312
+       ],
+       "color": "#6a3418",
+       "rotY": 40,
+       "appear": 18
+      },
+      {
+       "shape": "cyl",
+       "pos": [
+        -2.4,
+        3.07,
+        -3.0
+       ],
+       "size": [
+        1.14,
+        0.12,
+        1.02
+       ],
+       "color": "#f6f4ee",
+       "rough": 0.4
+      },
+      {
+       "shape": "dome",
+       "pos": [
+        -2.4,
+        3.12,
+        -3.0
+       ],
+       "size": [
+        0.864,
+        0.66
+       ],
+       "color": "#f4ead0"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        -2.1,
+        3.6765,
+        -2.88
+       ],
+       "size": [
+        0.384,
+        0.24,
+        0.312
+       ],
+       "color": "#7a3e22",
+       "rotY": 20
+      },
+      {
+       "shape": "box",
+       "pos": [
+        -2.6639999999999997,
+        3.52,
+        -3.1
+       ],
+       "size": [
+        0.36,
+        0.24,
+        0.288
+       ],
+       "color": "#8a4a28",
+       "rotY": -15
+      },
+      {
+       "shape": "box",
+       "pos": [
+        -2.38,
+        3.716,
+        -3.05
+       ],
+       "size": [
+        0.336,
+        0.216,
+        0.288
+       ],
+       "color": "#6a3418",
+       "rotY": 40
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "type": "clock_tick",
+     "at": 0,
+     "gain": -8
+    },
+    {
+     "type": "pop_c",
+     "word": 50,
+     "gain": -2
+    }
+   ],
+   "shadow": {
+    "focus": [
+     -6,
+     2,
+     -4
+    ],
+    "extent": 14
+   },
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#fff6e8",
+      "ground": "#9a8a7a",
+      "intensity": 2.2
+     },
+     "key": {
+      "color": "#ffffff",
+      "intensity": 2.2,
+      "from": [
+       0.3,
+       0.9,
+       0.6
+      ],
+      "shadow": true
+     }
+    }
+   },
+   "motionBlur": "off"
+  },
+  {
+   "id": "11_abend",
+   "cue": 53,
+   "set": "kitchen",
+   "look": "INTERIOR_NEUTRAL",
+   "actors": [
+    {
+     "character": "erzaehler",
+     "pos": [
+      -6.3,
+      -6.0
+     ],
+     "yaw": 0,
+     "faces": [
+      {
+       "f": 0,
+       "v": "dotSmile"
+      },
+      {
+       "word": 54,
+       "v": "neutralTalk"
+      }
+     ],
+     "look": [
+      0,
+      0.03
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 42,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       -5.4,
+       5.6,
+       5.0
+      ],
+      "target": [
+       -6.3,
+       4.4,
+       -5.0
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       -5.49,
+       5.48,
+       4.0
+      ],
+      "target": [
+       -6.3,
+       4.4,
+       -5.0
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "setParams": {
+    "chairs": [],
+    "table": {
+     "x": -6.3,
+     "z": -3.0,
+     "yaw": 0,
+     "length": 12,
+     "width": 2.6,
+     "height": 2.9
+    }
+   },
+   "shadow": {
+    "focus": [
+     -6,
+     2,
+     -4
+    ],
+    "extent": 12
+   },
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#d8a888",
+      "ground": "#5a3a3a",
+      "intensity": 1.6
+     },
+     "key": {
+      "color": "#ffb878",
+      "intensity": 2.0,
+      "from": [
+       0.6,
+       0.4,
+       0.7
+      ],
+      "shadow": true
+     }
+    }
+   },
+   "motionBlur": "off"
+  },
+  {
+   "id": "12_abend_teller",
+   "cue": 55,
+   "set": "kitchen",
+   "look": "INTERIOR_NEUTRAL",
+   "actors": [
+    {
+     "character": "erzaehler",
+     "pos": [
+      -6.3,
+      -6.0
+     ],
+     "yaw": 0,
+     "faces": [
+      {
+       "f": 0,
+       "v": "deadpan"
+      },
+      {
+       "f": 16,
+       "v": "blank"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 42,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       -6.0,
+       5.2,
+       4.0
+      ],
+      "target": [
+       -6.3,
+       4.2,
+       -4.6
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       -6.018,
+       5.14,
+       3.484
+      ],
+      "target": [
+       -6.3,
+       4.2,
+       -4.6
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "setParams": {
+    "chairs": [],
+    "table": {
+     "x": -6.3,
+     "z": -3.0,
+     "yaw": 0,
+     "length": 12,
+     "width": 2.6,
+     "height": 2.9
+    }
+   },
+   "vfx": [
+    {
+     "type": "props",
+     "items": [
+      {
+       "shape": "cyl",
+       "pos": [
+        -6.3,
+        3.07,
+        -3.0
+       ],
+       "size": [
+        1.9,
+        0.12,
+        1.7
+       ],
+       "color": "#f6f4ee",
+       "rough": 0.4,
+       "appear": 2
+      },
+      {
+       "shape": "dome",
+       "pos": [
+        -6.3,
+        3.12,
+        -3.0
+       ],
+       "size": [
+        1.44,
+        1.1
+       ],
+       "color": "#f4ead0",
+       "appear": 2
+      },
+      {
+       "shape": "box",
+       "pos": [
+        -5.8,
+        3.7565,
+        -2.88
+       ],
+       "size": [
+        0.64,
+        0.4,
+        0.52
+       ],
+       "color": "#7a3e22",
+       "rotY": 20,
+       "appear": 2
+      },
+      {
+       "shape": "box",
+       "pos": [
+        -6.74,
+        3.6,
+        -3.1
+       ],
+       "size": [
+        0.6,
+        0.4,
+        0.48
+       ],
+       "color": "#8a4a28",
+       "rotY": -15,
+       "appear": 2
+      },
+      {
+       "shape": "box",
+       "pos": [
+        -6.28,
+        3.8600000000000003,
+        -3.05
+       ],
+       "size": [
+        0.56,
+        0.36,
+        0.48
+       ],
+       "color": "#6a3418",
+       "rotY": 40,
+       "appear": 2
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "type": "bell_pop",
+     "at": 2
+    }
+   ],
+   "shadow": {
+    "focus": [
+     -6,
+     2,
+     -4
+    ],
+    "extent": 12
+   },
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#d8a888",
+      "ground": "#5a3a3a",
+      "intensity": 1.6
+     },
+     "key": {
+      "color": "#ffb878",
+      "intensity": 2.0,
+      "from": [
+       0.6,
+       0.4,
+       0.7
+      ],
+      "shadow": true
+     }
+    }
+   },
+   "motionBlur": "off"
+  },
+  {
+   "id": "13_hochzeit",
+   "cue": 58,
+   "set": "kurdTown",
+   "look": "BRIGHT_TOWN",
+   "actors": [
+    {
+     "character": "tanzA",
+     "pos": [
+      -11.2,
+      -22
+     ],
+     "yaw": 0,
+     "faces": [
+      {
+       "f": 0,
+       "v": "happyArcs"
+      },
+      {
+       "f": 12,
+       "v": "bigHappy"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "govend",
+       "at": 0
+      }
+     ],
+     "to": [
+      -8.7,
+      -22
+     ]
+    },
+    {
+     "character": "tanzB",
+     "pos": [
+      -5.6,
+      -22
+     ],
+     "yaw": 0,
+     "faces": [
+      {
+       "f": 0,
+       "v": "happyArcs"
+      },
+      {
+       "f": 15,
+       "v": "bigHappy"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "govend",
+       "at": -2
+      }
+     ],
+     "to": [
+      -3.0999999999999996,
+      -22
+     ]
+    },
+    {
+     "character": "tanzC",
+     "pos": [
+      0.0,
+      -22
+     ],
+     "yaw": 0,
+     "faces": [
+      {
+       "f": 0,
+       "v": "happyArcs"
+      },
+      {
+       "f": 18,
+       "v": "bigHappy"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "govend",
+       "at": -4
+      }
+     ],
+     "to": [
+      2.5,
+      -22
+     ]
+    },
+    {
+     "character": "tanzD",
+     "pos": [
+      5.599999999999998,
+      -22
+     ],
+     "yaw": 0,
+     "faces": [
+      {
+       "f": 0,
+       "v": "happyArcs"
+      },
+      {
+       "f": 21,
+       "v": "bigHappy"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "govend",
+       "at": -6
+      }
+     ],
+     "to": [
+      8.099999999999998,
+      -22
+     ]
+    },
+    {
+     "character": "blond",
+     "pos": [
+      11.2,
+      -22
+     ],
+     "yaw": 0,
+     "faces": [
+      {
+       "f": 0,
+       "v": "happyArcs"
+      },
+      {
+       "f": 24,
+       "v": "bigHappy"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "govend",
+       "at": -8
+      }
+     ],
+     "to": [
+      13.7,
+      -22
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 47,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       2,
+       8.5,
+       6
+      ],
+      "target": [
+       0,
+       4.0,
+       -22
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       1.6,
+       7.6,
+       0.4
+      ],
+      "target": [
+       0,
+       4.0,
+       -22
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "setParams": {
+    "wedding": {
+     "z0": -6,
+     "z1": -60
+    }
+   },
+   "crowds": [
+    {
+     "palette": "kurd",
+     "count": 50,
+     "area": [
+      -15,
+      -58,
+      15,
+      -32
+     ],
+     "facing": 0,
+     "seed": 21,
+     "beards": 0.55,
+     "mood": "cheer",
+     "cheer": 0.5
+    },
+    {
+     "palette": "kurd",
+     "count": 16,
+     "area": [
+      -16,
+      -30,
+      -11,
+      -8
+     ],
+     "facing": 90,
+     "seed": 22,
+     "beards": 0.55,
+     "mood": "cheer",
+     "cheer": 0.4
+    },
+    {
+     "palette": "kurd",
+     "count": 16,
+     "area": [
+      11,
+      -30,
+      16,
+      -8
+     ],
+     "facing": -90,
+     "seed": 23,
+     "beards": 0.55,
+     "mood": "cheer",
+     "cheer": 0.4
+    }
+   ],
+   "sfx": [
+    {
+     "type": "transition",
+     "at": 0,
+     "gain": -4
+    },
+    {
+     "type": "crowd_cheer",
+     "word": 59,
+     "gain": -12
+    }
+   ],
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     -26
+    ],
+    "extent": 40
+   },
+   "motionBlur": "off"
+  },
+  {
+   "id": "14_jeden_tag",
+   "cue": 60,
+   "set": "kurdTown",
+   "look": "BRIGHT_TOWN",
+   "actors": [
+    {
+     "character": "tanzB",
+     "pos": [
+      -11.2,
+      -26
+     ],
+     "yaw": 0,
+     "faces": [
+      {
+       "f": 0,
+       "v": "happyArcs"
+      },
+      {
+       "f": 12,
+       "v": "bigHappy"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "govend",
+       "at": 0
+      }
+     ],
+     "to": [
+      -14.2,
+      -26
+     ]
+    },
+    {
+     "character": "leyla",
+     "pos": [
+      -5.6,
+      -26
+     ],
+     "yaw": 0,
+     "faces": [
+      {
+       "f": 0,
+       "v": "happyArcs"
+      },
+      {
+       "f": 15,
+       "v": "bigHappy"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "govend",
+       "at": -2
+      }
+     ],
+     "to": [
+      -8.6,
+      -26
+     ]
+    },
+    {
+     "character": "tanzD",
+     "pos": [
+      0.0,
+      -26
+     ],
+     "yaw": 0,
+     "faces": [
+      {
+       "f": 0,
+       "v": "happyArcs"
+      },
+      {
+       "f": 18,
+       "v": "bigHappy"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "govend",
+       "at": -4
+      }
+     ],
+     "to": [
+      -3.0,
+      -26
+     ]
+    },
+    {
+     "character": "tanzA",
+     "pos": [
+      5.599999999999998,
+      -26
+     ],
+     "yaw": 0,
+     "faces": [
+      {
+       "f": 0,
+       "v": "happyArcs"
+      },
+      {
+       "f": 21,
+       "v": "bigHappy"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "govend",
+       "at": -6
+      }
+     ],
+     "to": [
+      2.599999999999998,
+      -26
+     ]
+    },
+    {
+     "character": "gross",
+     "pos": [
+      11.2,
+      -26
+     ],
+     "yaw": 0,
+     "faces": [
+      {
+       "f": 0,
+       "v": "happyArcs"
+      },
+      {
+       "f": 24,
+       "v": "bigHappy"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "govend",
+       "at": -8
+      }
+     ],
+     "to": [
+      8.2,
+      -26
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 47,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       -6,
+       12,
+       4
+      ],
+      "target": [
+       0,
+       3.5,
+       -28
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       -1.28,
+       10.98,
+       0.16
+      ],
+      "target": [
+       0,
+       3.5,
+       -28
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "setParams": {
+    "wedding": {
+     "z0": -6,
+     "z1": -60
+    }
+   },
+   "crowds": [
+    {
+     "palette": "kurd",
+     "count": 70,
+     "area": [
+      -15,
+      -60,
+      15,
+      -34
+     ],
+     "facing": 0,
+     "seed": 24,
+     "beards": 0.55,
+     "mood": "cheer",
+     "cheer": 0.6
+    }
+   ],
+   "sfx": [
+    {
+     "type": "pop_b",
+     "word": 61,
+     "gain": -2
+    }
+   ],
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     -30
+    ],
+    "extent": 45
+   },
+   "motionBlur": "off"
+  },
+  {
+   "id": "15_cousin",
+   "cue": 63,
+   "set": "kurdTown",
+   "look": "BRIGHT_TOWN",
+   "actors": [
+    {
+     "character": "braeutigam",
+     "pos": [
+      -1.6,
+      -24
+     ],
+     "yaw": 10,
+     "faces": [
+      {
+       "f": 0,
+       "v": "bigHappy"
+      },
+      {
+       "word": 66,
+       "v": "happyArcs"
+      }
+     ]
+    },
+    {
+     "character": "braut",
+     "pos": [
+      1.6,
+      -24
+     ],
+     "yaw": -10,
+     "faces": [
+      {
+       "f": 0,
+       "v": "happyArcs"
+      },
+      {
+       "word": 67,
+       "v": "bigHappy"
+      }
+     ]
+    },
+    {
+     "character": "erzaehler",
+     "pos": [
+      6.5,
+      -17
+     ],
+     "yaw": -40,
+     "faces": [
+      {
+       "f": 0,
+       "v": "neutralTalk"
+      },
+      {
+       "word": 67,
+       "v": "worried"
+      }
+     ],
+     "look": [
+      -0.04,
+      0
+     ]
+    },
+    {
+     "character": "dunkel",
+     "pos": [
+      -6.5,
+      -18
+     ],
+     "yaw": 30,
+     "faces": [
+      {
+       "f": 0,
+       "v": "bigHappy"
+      },
+      {
+       "word": 68,
+       "v": "laugh"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "pointAt",
+       "word": 67
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 47,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       1.2,
+       6.2,
+       -7
+      ],
+      "target": [
+       0.6,
+       4.4,
+       -23
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       1.092,
+       5.876,
+       -9.88
+      ],
+      "target": [
+       0.6,
+       4.4,
+       -23
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "setParams": {
+    "wedding": {
+     "z0": -6,
+     "z1": -60
+    }
+   },
+   "crowds": [
+    {
+     "palette": "kurd",
+     "count": 40,
+     "area": [
+      -15,
+      -58,
+      15,
+      -30
+     ],
+     "facing": 0,
+     "seed": 25,
+     "beards": 0.55,
+     "mood": "cheer",
+     "cheer": 0.5
+    }
+   ],
+   "sfx": [
+    {
+     "type": "pop_soft",
+     "word": 67,
+     "gain": -2
+    }
+   ],
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     -22
+    ],
+    "extent": 30
+   },
+   "motionBlur": "off"
+  },
+  {
+   "id": "16_arten",
+   "cue": 69,
+   "set": "kurdTown",
+   "look": "BRIGHT_TOWN",
+   "actors": [
+    {
+     "character": "gross",
+     "pos": [
+      -6.6,
+      0
+     ],
+     "yaw": 0,
+     "faces": [
+      {
+       "f": 0,
+       "v": "neutralTalk"
+      },
+      {
+       "word": 76,
+       "v": "dotSmile"
+      }
+     ],
+     "scale": 1.45
+    },
+    {
+     "character": "klein",
+     "pos": [
+      -2.2,
+      0
+     ],
+     "yaw": 0,
+     "faces": [
+      {
+       "f": 0,
+       "v": "neutralTalk"
+      },
+      {
+       "word": 77,
+       "v": "bigHappy"
+      }
+     ],
+     "scale": 0.62
+    },
+    {
+     "character": "blond",
+     "pos": [
+      2.2,
+      0
+     ],
+     "yaw": 0,
+     "faces": [
+      {
+       "f": 0,
+       "v": "neutralTalk"
+      },
+      {
+       "word": 78,
+       "v": "happyArcs"
+      }
+     ],
+     "scale": 1.0
+    },
+    {
+     "character": "dunkel",
+     "pos": [
+      6.6,
+      0
+     ],
+     "yaw": 0,
+     "faces": [
+      {
+       "f": 0,
+       "v": "neutralTalk"
+      },
+      {
+       "word": 79,
+       "v": "smug"
+      }
+     ],
+     "scale": 1.0
+    }
+   ],
+   "camera": {
+    "fov": 47,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       0,
+       6.0,
+       21
+      ],
+      "target": [
+       0,
+       4.0,
+       0
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       0.0,
+       5.7,
+       17.85
+      ],
+      "target": [
+       0,
+       4.0,
+       0
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "crowds": [
+    {
+     "palette": "kurd",
+     "count": 23,
+     "area": [
+      -16,
+      -80,
+      -9.5,
+      -20
+     ],
+     "facing": 90,
+     "seed": 27,
+     "beards": 0.55,
+     "mood": "calm",
+     "walk": 0.4,
+     "bothWays": true,
+     "walkDir": 0
+    },
+    {
+     "palette": "kurd",
+     "count": 23,
+     "area": [
+      9.5,
+      -80,
+      16,
+      -20
+     ],
+     "facing": -90,
+     "seed": 28,
+     "beards": 0.55,
+     "mood": "calm",
+     "walk": 0.4,
+     "bothWays": true,
+     "walkDir": 0
+    }
+   ],
+   "sfx": [
+    {
+     "type": "transition",
+     "at": 0,
+     "gain": -4
+    }
+   ],
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     0
+    ],
+    "extent": 40
+   },
+   "motionBlur": "off"
+  },
+  {
+   "id": "17_gross",
+   "cue": 76,
+   "set": "kurdTown",
+   "look": "BRIGHT_TOWN",
+   "actors": [
+    {
+     "character": "gross",
+     "pos": [
+      0,
+      0
+     ],
+     "yaw": 0,
+     "faces": [
+      {
+       "f": 0,
+       "v": "smug"
+      },
+      {
+       "f": 10,
+       "v": "bigHappy"
+      }
+     ],
+     "scale": 1.6
+    }
+   ],
+   "camera": {
+    "fov": 50,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       1.0,
+       3.0,
+       11
+      ],
+      "target": [
+       0,
+       6.6,
+       0
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       0.9,
+       3.36,
+       9.9
+      ],
+      "target": [
+       0,
+       6.6,
+       0
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "crowds": [
+    {
+     "palette": "kurd",
+     "count": 23,
+     "area": [
+      -16,
+      -90,
+      -9.5,
+      -14
+     ],
+     "facing": 90,
+     "seed": 28,
+     "beards": 0.55,
+     "mood": "calm",
+     "walk": 0.4,
+     "bothWays": true,
+     "walkDir": 0
+    },
+    {
+     "palette": "kurd",
+     "count": 23,
+     "area": [
+      9.5,
+      -90,
+      16,
+      -14
+     ],
+     "facing": -90,
+     "seed": 29,
+     "beards": 0.55,
+     "mood": "calm",
+     "walk": 0.4,
+     "bothWays": true,
+     "walkDir": 0
+    }
+   ],
+   "sfx": [
+    {
+     "type": "whoosh_short",
+     "at": 0
+    },
+    {
+     "type": "bell_pop",
+     "word": 76,
+     "gain": -2
+    }
+   ],
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     0
+    ],
+    "extent": 40
+   },
+   "motionBlur": "off"
+  },
+  {
+   "id": "18_klein",
+   "cue": 77,
+   "set": "kurdTown",
+   "look": "BRIGHT_TOWN",
+   "actors": [
+    {
+     "character": "klein",
+     "pos": [
+      0,
+      0
+     ],
+     "yaw": 0,
+     "faces": [
+      {
+       "f": 0,
+       "v": "bigHappy"
+      },
+      {
+       "f": 10,
+       "v": "happyArcs"
+      }
+     ],
+     "scale": 0.62
+    }
+   ],
+   "camera": {
+    "fov": 45,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       0.6,
+       7.5,
+       7.0
+      ],
+      "target": [
+       0,
+       2.6,
+       0
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       0.54,
+       7.01,
+       6.3
+      ],
+      "target": [
+       0,
+       2.6,
+       0
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "crowds": [
+    {
+     "palette": "kurd",
+     "count": 23,
+     "area": [
+      -16,
+      -90,
+      -9.5,
+      -14
+     ],
+     "facing": 90,
+     "seed": 29,
+     "beards": 0.55,
+     "mood": "calm",
+     "walk": 0.4,
+     "bothWays": true,
+     "walkDir": 0
+    },
+    {
+     "palette": "kurd",
+     "count": 23,
+     "area": [
+      9.5,
+      -90,
+      16,
+      -14
+     ],
+     "facing": -90,
+     "seed": 30,
+     "beards": 0.55,
+     "mood": "calm",
+     "walk": 0.4,
+     "bothWays": true,
+     "walkDir": 0
+    }
+   ],
+   "sfx": [
+    {
+     "type": "pop_soft_in",
+     "word": 77,
+     "gain": -2
+    }
+   ],
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     0
+    ],
+    "extent": 40
+   },
+   "motionBlur": "off"
+  },
+  {
+   "id": "19_blond",
+   "cue": 78,
+   "set": "kurdTown",
+   "look": "BRIGHT_TOWN",
+   "actors": [
+    {
+     "character": "blond",
+     "pos": [
+      0,
+      0
+     ],
+     "yaw": 0,
+     "faces": [
+      {
+       "f": 0,
+       "v": "happyArcs"
+      },
+      {
+       "f": 12,
+       "v": "smug"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "wave",
+       "at": 4
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 40,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       -1.0,
+       4.9,
+       8.2
+      ],
+      "target": [
+       0,
+       3.5500000000000003,
+       0
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       -0.93,
+       4.806,
+       7.626
+      ],
+      "target": [
+       0,
+       3.5500000000000003,
+       0
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "crowds": [
+    {
+     "palette": "kurd",
+     "count": 23,
+     "area": [
+      -16,
+      -90,
+      -9.5,
+      -14
+     ],
+     "facing": 90,
+     "seed": 30,
+     "beards": 0.55,
+     "mood": "calm",
+     "walk": 0.4,
+     "bothWays": true,
+     "walkDir": 0
+    },
+    {
+     "palette": "kurd",
+     "count": 23,
+     "area": [
+      9.5,
+      -90,
+      16,
+      -14
+     ],
+     "facing": -90,
+     "seed": 31,
+     "beards": 0.55,
+     "mood": "calm",
+     "walk": 0.4,
+     "bothWays": true,
+     "walkDir": 0
+    }
+   ],
+   "sfx": [
+    {
+     "type": "pop_c",
+     "word": 78,
+     "gain": -2
+    }
+   ],
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     0
+    ],
+    "extent": 40
+   },
+   "motionBlur": "off"
+  },
+  {
+   "id": "20_dunkel",
+   "cue": 79,
+   "set": "kurdTown",
+   "look": "BRIGHT_TOWN",
+   "actors": [
+    {
+     "character": "dunkel",
+     "pos": [
+      0,
+      0
+     ],
+     "yaw": 0,
+     "faces": [
+      {
+       "f": 0,
+       "v": "smug"
+      },
+      {
+       "f": 12,
+       "v": "bigHappy"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "strokeBeard",
+       "at": 2
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 40,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       1.2,
+       4.9,
+       8.2
+      ],
+      "target": [
+       0,
+       3.5500000000000003,
+       0
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       1.116,
+       4.806,
+       7.626
+      ],
+      "target": [
+       0,
+       3.5500000000000003,
+       0
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "crowds": [
+    {
+     "palette": "kurd",
+     "count": 23,
+     "area": [
+      -16,
+      -90,
+      -9.5,
+      -14
+     ],
+     "facing": 90,
+     "seed": 31,
+     "beards": 0.55,
+     "mood": "calm",
+     "walk": 0.4,
+     "bothWays": true,
+     "walkDir": 0
+    },
+    {
+     "palette": "kurd",
+     "count": 23,
+     "area": [
+      9.5,
+      -90,
+      16,
+      -14
+     ],
+     "facing": -90,
+     "seed": 32,
+     "beards": 0.55,
+     "mood": "calm",
+     "walk": 0.4,
+     "bothWays": true,
+     "walkDir": 0
+    }
+   ],
+   "sfx": [
+    {
+     "type": "pop_b",
+     "word": 79,
+     "gain": -2
+    }
+   ],
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     0
+    ],
+    "extent": 40
+   },
+   "motionBlur": "off"
+  },
+  {
+   "id": "21_mich",
+   "cue": 80,
+   "set": "kurdTown",
+   "look": "BRIGHT_TOWN",
+   "actors": [
+    {
+     "character": "erzaehler",
+     "pos": [
+      0,
+      0
+     ],
+     "yaw": 0,
+     "faces": [
+      {
+       "f": 0,
+       "v": "blank"
+      },
+      {
+       "word": 84,
+       "v": "dotSmile"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 47,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       0,
+       7.5,
+       26
+      ],
+      "target": [
+       0,
+       3.6,
+       0
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       0.0,
+       6.642,
+       20.28
+      ],
+      "target": [
+       0,
+       3.6,
+       0
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "crowds": [
+    {
+     "palette": "kurd",
+     "count": 10,
+     "area": [
+      -16,
+      -120,
+      -10,
+      -60
+     ],
+     "facing": 90,
+     "seed": 32,
+     "beards": 0.55,
+     "mood": "calm",
+     "walk": 0.6,
+     "bothWays": true,
+     "walkDir": 0
+    },
+    {
+     "palette": "kurd",
+     "count": 10,
+     "area": [
+      10,
+      -120,
+      16,
+      -60
+     ],
+     "facing": -90,
+     "seed": 33,
+     "beards": 0.55,
+     "mood": "calm",
+     "walk": 0.6,
+     "bothWays": true,
+     "walkDir": 0
+    }
+   ],
+   "sfx": [
+    {
+     "type": "pop_soft",
+     "word": 84,
+     "gain": -4
+    }
+   ],
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     0
+    ],
+    "extent": 40
+   },
+   "motionBlur": "off"
+  },
+  {
+   "id": "22_nichts",
+   "cue": 85,
+   "set": "kurdTown",
+   "look": "BRIGHT_TOWN",
+   "actors": [
+    {
+     "character": "erzaehler",
+     "pos": [
+      0,
+      0
+     ],
+     "yaw": 0,
+     "faces": [
+      {
+       "f": 0,
+       "v": "neutralTalk"
+      },
+      {
+       "word": 89,
+       "v": "deadpan"
+      }
+     ],
+     "talk": [
+      85,
+      90
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 40,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       0.6,
+       4.9,
+       7.8
+      ],
+      "target": [
+       0,
+       3.5500000000000003,
+       0
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       0.552,
+       4.792,
+       7.176
+      ],
+      "target": [
+       0,
+       3.5500000000000003,
+       0
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "crowds": [
+    {
+     "palette": "kurd",
+     "count": 23,
+     "area": [
+      -16,
+      -90,
+      -9.5,
+      -14
+     ],
+     "facing": 90,
+     "seed": 34,
+     "beards": 0.55,
+     "mood": "calm",
+     "walk": 0.4,
+     "bothWays": true,
+     "walkDir": 0
+    },
+    {
+     "palette": "kurd",
+     "count": 23,
+     "area": [
+      9.5,
+      -90,
+      16,
+      -14
+     ],
+     "facing": -90,
+     "seed": 35,
+     "beards": 0.55,
+     "mood": "calm",
+     "walk": 0.4,
+     "bothWays": true,
+     "walkDir": 0
+    }
+   ],
+   "sfx": [
+    {
+     "type": "click",
+     "word": 90,
+     "gain": -3
+    }
+   ],
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     0
+    ],
+    "extent": 40
+   },
+   "motionBlur": "off"
+  },
+  {
+   "id": "23_jeder_jeden",
+   "cue": 91,
+   "set": "kurdTown",
+   "look": "BRIGHT_TOWN",
+   "actors": [
+    {
+     "character": "tanzB",
+     "pos": [
+      -4,
+      -6
+     ],
+     "yaw": 60,
+     "faces": [
+      {
+       "f": 0,
+       "v": "bigHappy"
+      },
+      {
+       "f": 20,
+       "v": "happyArcs"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "wave",
+       "at": 4
+      }
+     ]
+    },
+    {
+     "character": "gross",
+     "pos": [
+      4.5,
+      -10
+     ],
+     "yaw": -60,
+     "faces": [
+      {
+       "f": 0,
+       "v": "happyArcs"
+      },
+      {
+       "f": 16,
+       "v": "bigHappy"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "wave",
+       "at": 8
+      }
+     ],
+     "scale": 1.3
+    },
+    {
+     "character": "opa",
+     "pos": [
+      -6,
+      -16
+     ],
+     "yaw": 40,
+     "faces": [
+      {
+       "f": 0,
+       "v": "laugh"
+      },
+      {
+       "f": 24,
+       "v": "bigHappy"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "wave",
+       "at": 14
+      }
+     ]
+    },
+    {
+     "character": "tanzA",
+     "pos": [
+      5,
+      -20
+     ],
+     "yaw": -40,
+     "faces": [
+      {
+       "f": 0,
+       "v": "bigHappy"
+      },
+      {
+       "f": 18,
+       "v": "happyArcs"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "wave",
+       "at": 2
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 47,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       0,
+       9,
+       16
+      ],
+      "target": [
+       0,
+       3.6,
+       -12
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       0.0,
+       7.92,
+       10.4
+      ],
+      "target": [
+       0,
+       3.6,
+       -12
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "setParams": {
+    "teahouse": {
+     "side": "left",
+     "tables": 2
+    }
+   },
+   "crowds": [
+    {
+     "palette": "kurd",
+     "count": 60,
+     "area": [
+      -15,
+      -110,
+      15,
+      -26
+     ],
+     "facing": 0,
+     "seed": 35,
+     "beards": 0.55,
+     "mood": "cheer",
+     "walk": 0.5,
+     "bothWays": true,
+     "cheer": 0.3
+    }
+   ],
+   "sfx": [
+    {
+     "type": "transition",
+     "at": 0,
+     "gain": -5
+    },
+    {
+     "type": "pop_soft",
+     "word": 97,
+     "gain": -2
+    }
+   ],
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     -14
+    ],
+    "extent": 40
+   },
+   "motionBlur": "off"
+  },
+  {
+   "id": "24_zwei",
+   "cue": 98,
+   "set": "kurdTown",
+   "look": "BRIGHT_TOWN",
+   "actors": [
+    {
+     "character": "tanzB",
+     "pos": [
+      -13.2,
+      -10.5
+     ],
+     "yaw": 0,
+     "faces": [
+      {
+       "f": 0,
+       "v": "neutralTalk"
+      },
+      {
+       "word": 104,
+       "v": "bigHappy"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "walk",
+       "at": -100
+      }
+     ],
+     "to": [
+      -12.7,
+      -3.6
+     ]
+    },
+    {
+     "character": "dunkel",
+     "pos": [
+      -11.8,
+      7.5
+     ],
+     "yaw": 180,
+     "faces": [
+      {
+       "f": 0,
+       "v": "neutralTalk"
+      },
+      {
+       "word": 104,
+       "v": "bigHappy"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "walk",
+       "at": -100
+      }
+     ],
+     "to": [
+      -12.3,
+      0.4
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 47,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       12,
+       6.2,
+       -1.6
+      ],
+      "target": [
+       -12.5,
+       4.2,
+       -1.6
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       8.57,
+       5.92,
+       -1.6
+      ],
+      "target": [
+       -12.5,
+       4.2,
+       -1.6
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "crowds": [
+    {
+     "palette": "kurd",
+     "count": 14,
+     "area": [
+      9.5,
+      -60,
+      16,
+      -14
+     ],
+     "facing": -90,
+     "seed": 46,
+     "beards": 0.55,
+     "mood": "calm",
+     "walk": 0.5,
+     "bothWays": true,
+     "walkDir": 0
+    }
+   ],
+   "sfx": [
+    {
+     "type": "whoosh_quick",
+     "at": 0,
+     "gain": -4
+    }
+   ],
+   "shadow": {
+    "focus": [
+     -12,
+     0,
+     -2
+    ],
+    "extent": 26
+   },
+   "motionBlur": "off"
+  },
+  {
+   "id": "25_cawa",
+   "cue": 106,
+   "set": "kurdTown",
+   "look": "BRIGHT_TOWN",
+   "actors": [
+    {
+     "character": "tanzB",
+     "pos": [
+      -12.7,
+      -3.6
+     ],
+     "yaw": 0,
+     "faces": [
+      {
+       "f": 0,
+       "v": "bigHappy"
+      },
+      {
+       "word": 111,
+       "v": "happyArcs"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "handOnHeart",
+       "word": 109
+      }
+     ],
+     "talk": [
+      109,
+      111
+     ]
+    },
+    {
+     "character": "dunkel",
+     "pos": [
+      -12.3,
+      0.4
+     ],
+     "yaw": 180,
+     "faces": [
+      {
+       "f": 0,
+       "v": "happyArcs"
+      },
+      {
+       "word": 110,
+       "v": "neutralTalk"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 42,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       -9.4,
+       5.4,
+       4.6
+      ],
+      "target": [
+       -12.7,
+       4.6,
+       -3.6
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       -9.73,
+       5.32,
+       3.78
+      ],
+      "target": [
+       -12.7,
+       4.6,
+       -3.6
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "type": "bell_pop",
+     "word": 109,
+     "gain": -2
+    }
+   ],
+   "shadow": {
+    "focus": [
+     -12,
+     0,
+     -2
+    ],
+    "extent": 16
+   },
+   "motionBlur": "off"
+  },
+  {
+   "id": "26_ez_bas",
+   "cue": 112,
+   "set": "kurdTown",
+   "look": "BRIGHT_TOWN",
+   "actors": [
+    {
+     "character": "dunkel",
+     "pos": [
+      -12.3,
+      0.4
+     ],
+     "yaw": 180,
+     "faces": [
+      {
+       "f": 0,
+       "v": "neutralTalk"
+      },
+      {
+       "word": 116,
+       "v": "bigHappy"
+      },
+      {
+       "word": 119,
+       "v": "happyArcs"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "handOnHeart",
+       "word": 116
+      }
+     ],
+     "talk": [
+      116,
+      119
+     ]
+    },
+    {
+     "character": "tanzB",
+     "pos": [
+      -12.7,
+      -3.6
+     ],
+     "yaw": 0,
+     "faces": [
+      {
+       "f": 0,
+       "v": "happyArcs"
+      },
+      {
+       "word": 117,
+       "v": "bigHappy"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 42,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       -15.0,
+       5.4,
+       -7.2
+      ],
+      "target": [
+       -12.3,
+       4.6,
+       0.4
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       -14.73,
+       5.32,
+       -6.44
+      ],
+      "target": [
+       -12.3,
+       4.6,
+       0.4
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "type": "pop_soft_in",
+     "word": 116,
+     "gain": -2
+    }
+   ],
+   "shadow": {
+    "focus": [
+     -12,
+     0,
+     -2
+    ],
+    "extent": 16
+   },
+   "motionBlur": "off"
+  },
+  {
+   "id": "27_nie_gesehen",
+   "cue": 120,
+   "set": "kurdTown",
+   "look": "BRIGHT_TOWN",
+   "actors": [
+    {
+     "character": "tanzB",
+     "pos": [
+      -12.7,
+      -3.6
+     ],
+     "yaw": 180,
+     "faces": [
+      {
+       "f": 0,
+       "v": "happyArcs"
+      },
+      {
+       "word": 126,
+       "v": "blank"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "walk",
+       "at": -100
+      }
+     ],
+     "to": [
+      -13.2,
+      -10
+     ]
+    },
+    {
+     "character": "dunkel",
+     "pos": [
+      -12.3,
+      0.4
+     ],
+     "yaw": 0,
+     "faces": [
+      {
+       "f": 0,
+       "v": "happyArcs"
+      },
+      {
+       "word": 126,
+       "v": "blank"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "walk",
+       "at": -100
+      }
+     ],
+     "to": [
+      -11.8,
+      7
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 47,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       12,
+       6.2,
+       -1.6
+      ],
+      "target": [
+       -12.5,
+       4.2,
+       -1.6
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       9.55,
+       6.4,
+       -1.6
+      ],
+      "target": [
+       -12.5,
+       4.2,
+       -1.6
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "crowds": [
+    {
+     "palette": "kurd",
+     "count": 14,
+     "area": [
+      9.5,
+      -60,
+      16,
+      -14
+     ],
+     "facing": -90,
+     "seed": 47,
+     "beards": 0.55,
+     "mood": "calm",
+     "walk": 0.5,
+     "bothWays": true,
+     "walkDir": 0
+    }
+   ],
+   "sfx": [
+    {
+     "type": "click",
+     "word": 126,
+     "gain": -3
+    }
+   ],
+   "shadow": {
+    "focus": [
+     -12,
+     0,
+     -2
+    ],
+    "extent": 26
+   },
+   "motionBlur": "off"
+  },
+  {
+   "id": "28_spiegel",
+   "cue": 128,
+   "set": "kitchen",
+   "look": "INTERIOR_NEUTRAL",
+   "actors": [
+    {
+     "character": "erzaehler",
+     "pos": [
+      -4,
+      -3.0
+     ],
+     "yaw": 180,
+     "faces": [
+      {
+       "f": 0,
+       "v": "neutralTalk"
+      },
+      {
+       "word": 133,
+       "v": "angryTalk"
+      }
+     ],
+     "talk": [
+      128,
+      136
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 47,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       1.0,
+       5.6,
+       6.5
+      ],
+      "target": [
+       -4.2,
+       5.3,
+       -10.5
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       0.272,
+       5.558,
+       4.12
+      ],
+      "target": [
+       -4.2,
+       5.3,
+       -10.5
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "setParams": {
+    "chairs": [],
+    "table": null,
+    "window": {
+     "z": -5.5,
+     "width": 5,
+     "y0": 6.0,
+     "y1": 9.8,
+     "glow": 0.25,
+     "sky": "#1a2444"
+    }
+   },
+   "vfx": [
+    {
+     "type": "props",
+     "items": [
+      {
+       "shape": "box",
+       "pos": [
+        -4,
+        5.2,
+        -10.7
+       ],
+       "size": [
+        4.6,
+        7.2,
+        0.3
+       ],
+       "color": "#b8904a",
+       "rough": 0.5
+      },
+      {
+       "shape": "box",
+       "pos": [
+        -4,
+        5.2,
+        -10.5
+       ],
+       "size": [
+        4.0,
+        6.6,
+        0.1
+       ],
+       "color": "#b8d0e0",
+       "rough": 0.05,
+       "metal": 0.6
+      },
+      {
+       "shape": "box",
+       "pos": [
+        -6.5,
+        6.5,
+        -10.45
+       ],
+       "size": [
+        0.25,
+        2.0,
+        0.05
+       ],
+       "color": "#ffffff",
+       "rough": 0.1,
+       "rotZ": -30,
+       "glow": 0.3
+      },
+      {
+       "shape": "box",
+       "pos": [
+        3.5,
+        3.0,
+        -8.5
+       ],
+       "size": [
+        3.0,
+        3.0,
+        2.0
+       ],
+       "color": "#8a5a34"
+      },
+      {
+       "shape": "cyl",
+       "pos": [
+        3.5,
+        5.0,
+        -8.5
+       ],
+       "size": [
+        0.5,
+        1.2,
+        0.8
+       ],
+       "color": "#fff2c8",
+       "glow": 0.9
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "type": "transition",
+     "at": 0,
+     "gain": -4
+    },
+    {
+     "type": "clock_tick",
+     "at": 6,
+     "gain": -8
+    }
+   ],
+   "shadow": {
+    "focus": [
+     -4,
+     2,
+     -8
+    ],
+    "extent": 12
+   },
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#7a86b8",
+      "ground": "#3a3040",
+      "intensity": 1.2
+     },
+     "key": {
+      "color": "#ffd6a0",
+      "intensity": 1.8,
+      "from": [
+       0.4,
+       0.8,
+       0.8
+      ],
+      "shadow": true
+     }
+    }
+   },
+   "motionBlur": "off"
+  },
+  {
+   "id": "29_aufgemalt",
+   "cue": 137,
+   "set": "kitchen",
+   "look": "INTERIOR_NEUTRAL",
+   "actors": [
+    {
+     "character": "erzaehlerBart",
+     "pos": [
+      -4,
+      -3.0
+     ],
+     "yaw": 180,
+     "faces": [
+      {
+       "f": 0,
+       "v": "smug"
+      },
+      {
+       "word": 140,
+       "v": "bigHappy"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "strokeBeard",
+       "word": 139
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 40,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       -4.6,
+       4.9,
+       -9.8
+      ],
+      "target": [
+       -4,
+       3.5500000000000003,
+       -3.0
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       -4.552,
+       4.792,
+       -9.256
+      ],
+      "target": [
+       -4,
+       3.5500000000000003,
+       -3.0
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "setParams": {
+    "chairs": [],
+    "table": null,
+    "window": {
+     "z": -5.5,
+     "width": 5,
+     "y0": 6.0,
+     "y1": 9.8,
+     "glow": 0.25,
+     "sky": "#1a2444"
+    }
+   },
+   "vfx": [
+    {
+     "type": "props",
+     "items": [
+      {
+       "shape": "box",
+       "pos": [
+        3.5,
+        3.0,
+        -8.5
+       ],
+       "size": [
+        3.0,
+        3.0,
+        2.0
+       ],
+       "color": "#8a5a34"
+      },
+      {
+       "shape": "cyl",
+       "pos": [
+        3.5,
+        5.0,
+        -8.5
+       ],
+       "size": [
+        0.5,
+        1.2,
+        0.8
+       ],
+       "color": "#fff2c8",
+       "glow": 0.9
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "type": "loading_soft",
+     "word": 138,
+     "gain": -6
+    },
+    {
+     "type": "bell_pop",
+     "word": 140
+    }
+   ],
+   "shadow": {
+    "focus": [
+     -4,
+     2,
+     -6
+    ],
+    "extent": 12
+   },
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#8a96c8",
+      "ground": "#4a4050",
+      "intensity": 1.5
+     },
+     "key": {
+      "color": "#ffd6a0",
+      "intensity": 2.2,
+      "from": [
+       0.35,
+       0.6,
+       -0.8
+      ],
+      "shadow": true
+     }
+    }
+   },
+   "motionBlur": "off"
+  },
+  {
+   "id": "30_ueben1",
+   "cue": 141,
+   "set": "kitchen",
+   "look": "INTERIOR_NEUTRAL",
+   "actors": [
+    {
+     "character": "erzaehlerBart",
+     "pos": [
+      -4,
+      -3.0
+     ],
+     "yaw": 180,
+     "faces": [
+      {
+       "f": 0,
+       "v": "eyesClosedTalk"
+      },
+      {
+       "word": 143,
+       "v": "neutralTalk"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "handOnHeart",
+       "word": 141
+      }
+     ],
+     "talk": [
+      141,
+      143
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 40,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       -2.6,
+       4.9,
+       -9.8
+      ],
+      "target": [
+       -4,
+       3.5500000000000003,
+       -3.0
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       -2.74,
+       4.765,
+       -9.12
+      ],
+      "target": [
+       -4,
+       3.5500000000000003,
+       -3.0
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "setParams": {
+    "chairs": [],
+    "table": null,
+    "window": {
+     "z": -5.5,
+     "width": 5,
+     "y0": 6.0,
+     "y1": 9.8,
+     "glow": 0.25,
+     "sky": "#1a2444"
+    }
+   },
+   "vfx": [
+    {
+     "type": "props",
+     "items": [
+      {
+       "shape": "box",
+       "pos": [
+        3.5,
+        3.0,
+        -8.5
+       ],
+       "size": [
+        3.0,
+        3.0,
+        2.0
+       ],
+       "color": "#8a5a34"
+      },
+      {
+       "shape": "cyl",
+       "pos": [
+        3.5,
+        5.0,
+        -8.5
+       ],
+       "size": [
+        0.5,
+        1.2,
+        0.8
+       ],
+       "color": "#fff2c8",
+       "glow": 0.9
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "type": "pop_c",
+     "word": 141,
+     "gain": -4
+    }
+   ],
+   "shadow": {
+    "focus": [
+     -4,
+     2,
+     -8
+    ],
+    "extent": 12
+   },
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#8a96c8",
+      "ground": "#4a4050",
+      "intensity": 1.5
+     },
+     "key": {
+      "color": "#ffd6a0",
+      "intensity": 2.2,
+      "from": [
+       0.35,
+       0.6,
+       -0.8
+      ],
+      "shadow": true
+     }
+    }
+   },
+   "motionBlur": "off"
+  },
+  {
+   "id": "31_ueben2",
+   "cue": 144,
+   "set": "kitchen",
+   "look": "INTERIOR_NEUTRAL",
+   "actors": [
+    {
+     "character": "erzaehlerBart",
+     "pos": [
+      -4,
+      -3.0
+     ],
+     "yaw": 180,
+     "faces": [
+      {
+       "f": 0,
+       "v": "smug"
+      },
+      {
+       "word": 146,
+       "v": "happyArcs"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "pointAt",
+       "word": 144
+      }
+     ],
+     "talk": [
+      144,
+      146
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 40,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       -5.6,
+       4.9,
+       -9.6
+      ],
+      "target": [
+       -4,
+       3.5500000000000003,
+       -3.0
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       -5.44,
+       4.765,
+       -8.94
+      ],
+      "target": [
+       -4,
+       3.5500000000000003,
+       -3.0
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "setParams": {
+    "chairs": [],
+    "table": null,
+    "window": {
+     "z": -5.5,
+     "width": 5,
+     "y0": 6.0,
+     "y1": 9.8,
+     "glow": 0.25,
+     "sky": "#1a2444"
+    }
+   },
+   "vfx": [
+    {
+     "type": "props",
+     "items": [
+      {
+       "shape": "box",
+       "pos": [
+        3.5,
+        3.0,
+        -8.5
+       ],
+       "size": [
+        3.0,
+        3.0,
+        2.0
+       ],
+       "color": "#8a5a34"
+      },
+      {
+       "shape": "cyl",
+       "pos": [
+        3.5,
+        5.0,
+        -8.5
+       ],
+       "size": [
+        0.5,
+        1.2,
+        0.8
+       ],
+       "color": "#fff2c8",
+       "glow": 0.9
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "type": "pop_b",
+     "word": 144,
+     "gain": -4
+    }
+   ],
+   "shadow": {
+    "focus": [
+     -4,
+     2,
+     -8
+    ],
+    "extent": 12
+   },
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#8a96c8",
+      "ground": "#4a4050",
+      "intensity": 1.5
+     },
+     "key": {
+      "color": "#ffd6a0",
+      "intensity": 2.2,
+      "from": [
+       0.35,
+       0.6,
+       -0.8
+      ],
+      "shadow": true
+     }
+    }
+   },
+   "motionBlur": "off"
+  },
+  {
+   "id": "32_morgen",
+   "cue": 147,
+   "set": "kurdTown",
+   "look": "BRIGHT_TOWN",
+   "actors": [
+    {
+     "character": "erzaehlerBart",
+     "pos": [
+      6,
+      34
+     ],
+     "yaw": 200,
+     "faces": [
+      {
+       "f": 0,
+       "v": "bigHappy"
+      },
+      {
+       "word": 151,
+       "v": "smug"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "walk",
+       "at": -100
+      }
+     ],
+     "to": [
+      2,
+      24
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 47,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       4,
+       5.6,
+       22
+      ],
+      "target": [
+       6,
+       4.0,
+       34
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       0.5,
+       5.6,
+       14
+      ],
+      "target": [
+       2,
+       4.0,
+       24
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "setParams": {
+    "teahouse": {
+     "side": "left",
+     "tables": 2
+    }
+   },
+   "crowds": [
+    {
+     "palette": "kurd",
+     "count": 23,
+     "area": [
+      -16,
+      -60,
+      -9.5,
+      0
+     ],
+     "facing": 90,
+     "seed": 37,
+     "beards": 0.55,
+     "mood": "calm",
+     "walk": 0.5,
+     "bothWays": true,
+     "walkDir": 0
+    },
+    {
+     "palette": "kurd",
+     "count": 23,
+     "area": [
+      9.5,
+      -60,
+      16,
+      0
+     ],
+     "facing": -90,
+     "seed": 38,
+     "beards": 0.55,
+     "mood": "calm",
+     "walk": 0.5,
+     "bothWays": true,
+     "walkDir": 0
+    }
+   ],
+   "sfx": [
+    {
+     "type": "transition",
+     "at": 0,
+     "gain": -4
+    }
+   ],
+   "shadow": {
+    "focus": [
+     3,
+     0,
+     26
+    ],
+    "extent": 30
+   },
+   "motionBlur": "off"
+  },
+  {
+   "id": "33_teehaus",
+   "cue": 153,
+   "set": "kurdTown",
+   "look": "BRIGHT_TOWN",
+   "actors": [
+    {
+     "character": "onkel",
+     "pos": [
+      -12.6,
+      19.1
+     ],
+     "yaw": 90,
+     "faces": [
+      {
+       "f": 0,
+       "v": "neutralTalk"
+      },
+      {
+       "f": 16,
+       "v": "smug"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "sit",
+       "at": -60
+      },
+      {
+       "clip": "sipTea",
+       "at": 4
+      }
+     ],
+     "prop": "teaGlass",
+     "scale": 1.35
+    },
+    {
+     "character": "opa",
+     "pos": [
+      -14.87,
+      15.23
+     ],
+     "yaw": 61,
+     "faces": [
+      {
+       "f": 0,
+       "v": "laugh"
+      },
+      {
+       "f": 20,
+       "v": "neutralTalk"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "sit",
+       "at": -60
+      }
+     ]
+    },
+    {
+     "character": "gross",
+     "pos": [
+      -12.6,
+      12.1
+     ],
+     "yaw": 90,
+     "faces": [
+      {
+       "f": 0,
+       "v": "happyArcs"
+      },
+      {
+       "f": 14,
+       "v": "dotSmile"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "sit",
+       "at": -60
+      },
+      {
+       "clip": "sipTea",
+       "at": 10
+      }
+     ],
+     "prop": "teaGlass"
+    }
+   ],
+   "camera": {
+    "fov": 47,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       3,
+       8.5,
+       30
+      ],
+      "target": [
+       -12.5,
+       5.0,
+       14
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       0.21,
+       7.87,
+       27.12
+      ],
+      "target": [
+       -12.5,
+       5.0,
+       14
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "setParams": {
+    "teahouse": {
+     "side": "left",
+     "tables": 2
+    }
+   },
+   "sfx": [
+    {
+     "type": "pop_soft",
+     "word": 155,
+     "gain": -2
+    }
+   ],
+   "shadow": {
+    "focus": [
+     -12,
+     0,
+     15
+    ],
+    "extent": 24
+   },
+   "motionBlur": "off"
+  },
+  {
+   "id": "34_riesig",
+   "cue": 157,
+   "set": "kurdTown",
+   "look": "BRIGHT_TOWN",
+   "actors": [
+    {
+     "character": "onkel",
+     "pos": [
+      -12.6,
+      19.1
+     ],
+     "yaw": 90,
+     "faces": [
+      {
+       "f": 0,
+       "v": "blank"
+      },
+      {
+       "word": 161,
+       "v": "smug"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "sit",
+       "at": -60
+      },
+      {
+       "clip": "sipTea",
+       "at": 2
+      }
+     ],
+     "prop": "teaGlass",
+     "scale": 1.35
+    }
+   ],
+   "camera": {
+    "fov": 46,
+    "keys": [
+     {
+      "f": -1,
+      "pos": [
+       -5.4,
+       3.0,
+       20.6
+      ],
+      "target": [
+       -6.6,
+       5.6,
+       19.1
+      ]
+     },
+     {
+      "f": 4,
+      "pos": [
+       -5.4,
+       3.0,
+       20.6
+      ],
+      "target": [
+       -12.6,
+       5.6,
+       19.1
+      ],
+      "ease": "easeOutCubic"
+     },
+     {
+      "u": 1,
+      "pos": [
+       -6.12,
+       3.26,
+       20.45
+      ],
+      "target": [
+       -12.6,
+       5.6,
+       19.1
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "setParams": {
+    "teahouse": {
+     "side": "left",
+     "tables": 2
+    }
+   },
+   "sfx": [
+    {
+     "type": "whoosh_air",
+     "at": 0,
+     "gain": -4
+    },
+    {
+     "type": "bell_pop",
+     "word": 161,
+     "gain": -2
+    }
+   ],
+   "shadow": {
+    "focus": [
+     -12,
+     0,
+     18
+    ],
+    "extent": 16
+   },
+   "motionBlur": [
+    [
+     0,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "35_hingehen",
+   "cue": 162,
+   "set": "kurdTown",
+   "look": "BRIGHT_TOWN",
+   "actors": [
+    {
+     "character": "erzaehlerBart",
+     "pos": [
+      -2,
+      22
+     ],
+     "yaw": -113,
+     "faces": [
+      {
+       "f": 0,
+       "v": "smug"
+      },
+      {
+       "word": 166,
+       "v": "bigHappy"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "walk",
+       "at": -100
+      }
+     ],
+     "to": [
+      -8.0,
+      19.4
+     ]
+    },
+    {
+     "character": "onkel",
+     "pos": [
+      -12.6,
+      19.1
+     ],
+     "yaw": 90,
+     "faces": [
+      {
+       "f": 0,
+       "v": "blank"
+      },
+      {
+       "f": 20,
+       "v": "neutralTalk"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "sit",
+       "at": -60
+      }
+     ],
+     "prop": "teaGlass",
+     "scale": 1.35
+    }
+   ],
+   "camera": {
+    "fov": 47,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       -15.5,
+       6.6,
+       22.5
+      ],
+      "target": [
+       -6,
+       4.3,
+       19.6
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       -14.36,
+       6.324,
+       22.152
+      ],
+      "target": [
+       -6,
+       4.3,
+       19.6
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "setParams": {
+    "teahouse": {
+     "side": "left",
+     "tables": 2
+    }
+   },
+   "shadow": {
+    "focus": [
+     -9,
+     0,
+     19
+    ],
+    "extent": 18
+   },
+   "motionBlur": "off"
+  },
+  {
+   "id": "36_cawa_laut",
+   "cue": 167,
+   "set": "kurdTown",
+   "look": "BRIGHT_TOWN",
+   "actors": [
+    {
+     "character": "erzaehlerBart",
+     "pos": [
+      -8.0,
+      19.4
+     ],
+     "yaw": -90,
+     "faces": [
+      {
+       "f": 0,
+       "v": "bigHappy"
+      },
+      {
+       "word": 169,
+       "v": "laugh"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "handOnHeart",
+       "word": 167
+      }
+     ],
+     "talk": [
+      167,
+      169
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 40,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       -15.8,
+       4.9,
+       18.4
+      ],
+      "target": [
+       -8.0,
+       3.5500000000000003,
+       19.4
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       -15.332,
+       4.819,
+       18.46
+      ],
+      "target": [
+       -8.0,
+       3.5500000000000003,
+       19.4
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "setParams": {
+    "teahouse": {
+     "side": "left",
+     "tables": 2
+    }
+   },
+   "crowds": [
+    {
+     "palette": "kurd",
+     "count": 23,
+     "area": [
+      -16,
+      -30,
+      -9.5,
+      8
+     ],
+     "facing": 90,
+     "seed": 38,
+     "beards": 0.55,
+     "mood": "calm",
+     "walk": 0.4,
+     "bothWays": true,
+     "walkDir": 0
+    },
+    {
+     "palette": "kurd",
+     "count": 23,
+     "area": [
+      9.5,
+      -30,
+      16,
+      8
+     ],
+     "facing": -90,
+     "seed": 39,
+     "beards": 0.55,
+     "mood": "calm",
+     "walk": 0.4,
+     "bothWays": true,
+     "walkDir": 0
+    }
+   ],
+   "sfx": [
+    {
+     "type": "pop_soft_in",
+     "word": 167,
+     "gain": -2
+    }
+   ],
+   "shadow": {
+    "focus": [
+     -8,
+     0,
+     19
+    ],
+    "extent": 14
+   },
+   "motionBlur": "off"
+  },
+  {
+   "id": "37_tee_ab",
+   "cue": 170,
+   "set": "kurdTown",
+   "look": "BRIGHT_TOWN",
+   "actors": [
+    {
+     "character": "onkel",
+     "pos": [
+      -12.6,
+      19.1
+     ],
+     "yaw": 90,
+     "faces": [
+      {
+       "f": 0,
+       "v": "blank"
+      },
+      {
+       "word": 173,
+       "v": "blank"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "sit",
+       "at": -60
+      },
+      {
+       "clip": "presentPlate",
+       "at": -30
+      },
+      {
+       "clip": "setDown",
+       "word": 173
+      }
+     ],
+     "prop": "teaGlass",
+     "scale": 1.35
+    }
+   ],
+   "camera": {
+    "fov": 42,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       -6.6,
+       5.6,
+       22.6
+      ],
+      "target": [
+       -12.0,
+       4.6,
+       18.9
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       -7.248,
+       5.48,
+       22.156
+      ],
+      "target": [
+       -12.0,
+       4.6,
+       18.9
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "setParams": {
+    "teahouse": {
+     "side": "left",
+     "tables": 2
+    }
+   },
+   "sfx": [
+    {
+     "type": "click",
+     "word": 173,
+     "gain": 0
+    }
+   ],
+   "shadow": {
+    "focus": [
+     -12,
+     0,
+     18
+    ],
+    "extent": 12
+   },
+   "motionBlur": "off"
+  },
+  {
+   "id": "38_still",
+   "cue": 175,
+   "set": "kurdTown",
+   "look": "BRIGHT_TOWN",
+   "actors": [
+    {
+     "character": "erzaehlerBart",
+     "pos": [
+      -8.0,
+      19.4
+     ],
+     "yaw": -90,
+     "faces": [
+      {
+       "f": 0,
+       "v": "bigHappy"
+      },
+      {
+       "word": 178,
+       "v": "nervous"
+      }
+     ]
+    },
+    {
+     "character": "onkel",
+     "pos": [
+      -12.6,
+      19.1
+     ],
+     "yaw": 90,
+     "faces": [
+      {
+       "f": 0,
+       "v": "blank"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "sit",
+       "at": -60
+      }
+     ],
+     "scale": 1.35
+    }
+   ],
+   "camera": {
+    "fov": 47,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       4,
+       10,
+       36
+      ],
+      "target": [
+       -8,
+       3.5,
+       14
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       2.08,
+       8.96,
+       32.48
+      ],
+      "target": [
+       -8,
+       3.5,
+       14
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "setParams": {
+    "teahouse": {
+     "side": "left",
+     "tables": 2
+    }
+   },
+   "crowds": [
+    {
+     "palette": "kurd",
+     "count": 36,
+     "area": [
+      -6,
+      -40,
+      15,
+      10
+     ],
+     "facing": 270,
+     "seed": 39,
+     "beards": 0.55,
+     "mood": "stunned"
+    },
+    {
+     "palette": "kurd",
+     "count": 14,
+     "area": [
+      -16,
+      -30,
+      -10,
+      4
+     ],
+     "facing": 0,
+     "seed": 40,
+     "beards": 0.55,
+     "mood": "stunned"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "riser_fear",
+     "word": 177,
+     "gain": -8
+    }
+   ],
+   "shadow": {
+    "focus": [
+     -6,
+     0,
+     10
+    ],
+    "extent": 36
+   },
+   "motionBlur": "off"
+  },
+  {
+   "id": "39_schaut",
+   "cue": 180,
+   "set": "kurdTown",
+   "look": "BRIGHT_TOWN",
+   "actors": [
+    {
+     "character": "onkel",
+     "pos": [
+      -12.6,
+      19.1
+     ],
+     "yaw": 90,
+     "faces": [
+      {
+       "f": 0,
+       "v": "blank"
+      },
+      {
+       "word": 182,
+       "v": "smug"
+      },
+      {
+       "word": 184,
+       "v": "blank"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "sit",
+       "at": -60
+      }
+     ],
+     "scale": 1.35,
+     "blink": false,
+     "look": [
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 38,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       -6.8,
+       5.9,
+       19.6
+      ],
+      "target": [
+       -12.6,
+       5.6,
+       19.1
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       -7.38,
+       5.87,
+       19.55
+      ],
+      "target": [
+       -12.6,
+       5.6,
+       19.1
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "setParams": {
+    "teahouse": {
+     "side": "left",
+     "tables": 2
+    }
+   },
+   "shadow": {
+    "focus": [
+     -12,
+     0,
+     18
+    ],
+    "extent": 12
+   },
+   "motionBlur": "off"
+  },
+  {
+   "id": "40_steht_auf",
+   "cue": 185,
+   "set": "kurdTown",
+   "look": "BRIGHT_TOWN",
+   "actors": [
+    {
+     "character": "onkel",
+     "pos": [
+      -11.6,
+      19.1
+     ],
+     "yaw": 90,
+     "faces": [
+      {
+       "f": 0,
+       "v": "blank"
+      },
+      {
+       "word": 189,
+       "v": "neutralTalk"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "standTall",
+       "word": 186
+      }
+     ],
+     "scale": 1.45
+    }
+   ],
+   "camera": {
+    "fov": 50,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       -5.0,
+       2.4,
+       21.6
+      ],
+      "target": [
+       -11.6,
+       6.4,
+       19.1
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       -5.528,
+       2.72,
+       21.4
+      ],
+      "target": [
+       -11.6,
+       6.4,
+       19.1
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "setParams": {
+    "teahouse": {
+     "side": "left",
+     "tables": 2
+    }
+   },
+   "sfx": [
+    {
+     "type": "riser",
+     "word": 191,
+     "gain": -4,
+     "lead": 1.84
+    },
+    {
+     "type": "whoosh_quick",
+     "word": 186,
+     "gain": -4
+    }
+   ],
+   "shadow": {
+    "focus": [
+     -11,
+     0,
+     18
+    ],
+    "extent": 14
+   },
+   "motionBlur": "off"
+  },
+  {
+   "id": "41_warte",
+   "cue": 191,
+   "set": "kurdTown",
+   "look": "BRIGHT_TOWN",
+   "actors": [
+    {
+     "character": "onkel",
+     "pos": [
+      -11.6,
+      19.1
+     ],
+     "yaw": 90,
+     "faces": [
+      {
+       "f": 0,
+       "v": "angryTalk"
+      },
+      {
+       "word": 192,
+       "v": "hollowShock"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "pointAt",
+       "word": 191
+      }
+     ],
+     "talk": [
+      191,
+      192
+     ],
+     "scale": 1.45
+    }
+   ],
+   "camera": {
+    "fov": 40,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       -2.9,
+       7.105,
+       18.1
+      ],
+      "target": [
+       -11.6,
+       5.147500000000001,
+       19.1
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       -3.596,
+       6.948,
+       18.18
+      ],
+      "target": [
+       -11.6,
+       5.147500000000001,
+       19.1
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "setParams": {
+    "teahouse": {
+     "side": "left",
+     "tables": 2
+    }
+   },
+   "sfx": [
+    {
+     "type": "camera_shutter",
+     "word": 191,
+     "gain": -4
+    }
+   ],
+   "shadow": {
+    "focus": [
+     -11,
+     0,
+     18
+    ],
+    "extent": 14
+   },
+   "motionBlur": "off"
+  },
+  {
+   "id": "42_leyla",
+   "cue": 193,
+   "set": "kurdTown",
+   "look": "BRIGHT_TOWN",
+   "actors": [
+    {
+     "character": "onkel",
+     "pos": [
+      -11.6,
+      19.1
+     ],
+     "yaw": 90,
+     "faces": [
+      {
+       "f": 0,
+       "v": "hollowShock"
+      },
+      {
+       "word": 197,
+       "v": "bigHappy"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "armsUp",
+       "word": 199
+      }
+     ],
+     "talk": [
+      193,
+      199
+     ],
+     "scale": 1.45
+    },
+    {
+     "character": "erzaehlerBart",
+     "pos": [
+      -6.4,
+      19.4
+     ],
+     "yaw": -90,
+     "faces": [
+      {
+       "f": 0,
+       "v": "nervous"
+      },
+      {
+       "word": 199,
+       "v": "hollowShock"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 47,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       -3.0,
+       6.2,
+       27.5
+      ],
+      "target": [
+       -9.4,
+       5.2,
+       19.2
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       -4.024,
+       6.04,
+       26.172
+      ],
+      "target": [
+       -9.4,
+       5.2,
+       19.2
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "setParams": {
+    "teahouse": {
+     "side": "left",
+     "tables": 2
+    }
+   },
+   "sfx": [
+    {
+     "type": "bell_pop",
+     "word": 199
+    }
+   ],
+   "shadow": {
+    "focus": [
+     -9,
+     0,
+     19
+    ],
+    "extent": 16
+   },
+   "motionBlur": "off"
+  },
+  {
+   "id": "43_mutter",
+   "cue": 200,
+   "set": "kitchen",
+   "look": "INTERIOR_NEUTRAL",
+   "actors": [
+    {
+     "character": "leyla",
+     "pos": [
+      -6.3,
+      -6.0
+     ],
+     "yaw": 0,
+     "faces": [
+      {
+       "f": 0,
+       "v": "happyArcs"
+      },
+      {
+       "word": 202,
+       "v": "bigHappy"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "wave",
+       "word": 201
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 47,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       -6.0,
+       6.2,
+       8.0
+      ],
+      "target": [
+       -6.3,
+       4.2,
+       -5.0
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       -6.048,
+       5.88,
+       5.92
+      ],
+      "target": [
+       -6.3,
+       4.2,
+       -5.0
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "setParams": {
+    "chairs": [],
+    "table": {
+     "x": -6.3,
+     "z": -3.0,
+     "yaw": 0,
+     "length": 12,
+     "width": 2.6,
+     "height": 2.9
+    }
+   },
+   "vfx": [
+    {
+     "type": "props",
+     "items": [
+      {
+       "shape": "cyl",
+       "pos": [
+        -8.3,
+        3.07,
+        -3.0
+       ],
+       "size": [
+        1.2349999999999999,
+        0.12,
+        1.105
+       ],
+       "color": "#f6f4ee",
+       "rough": 0.4
+      },
+      {
+       "shape": "dome",
+       "pos": [
+        -8.3,
+        3.12,
+        -3.0
+       ],
+       "size": [
+        0.9359999999999999,
+        0.7150000000000001
+       ],
+       "color": "#f4ead0"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        -7.9750000000000005,
+        3.6864999999999997,
+        -2.88
+       ],
+       "size": [
+        0.41600000000000004,
+        0.26,
+        0.338
+       ],
+       "color": "#7a3e22",
+       "rotY": 20
+      },
+      {
+       "shape": "box",
+       "pos": [
+        -8.586,
+        3.53,
+        -3.1
+       ],
+       "size": [
+        0.39,
+        0.26,
+        0.312
+       ],
+       "color": "#8a4a28",
+       "rotY": -15
+      },
+      {
+       "shape": "box",
+       "pos": [
+        -8.280000000000001,
+        3.734,
+        -3.05
+       ],
+       "size": [
+        0.36400000000000005,
+        0.23399999999999999,
+        0.312
+       ],
+       "color": "#6a3418",
+       "rotY": 40
+      },
+      {
+       "shape": "cyl",
+       "pos": [
+        -4.3,
+        3.07,
+        -3.0
+       ],
+       "size": [
+        1.2349999999999999,
+        0.12,
+        1.105
+       ],
+       "color": "#f6f4ee",
+       "rough": 0.4
+      },
+      {
+       "shape": "dome",
+       "pos": [
+        -4.3,
+        3.12,
+        -3.0
+       ],
+       "size": [
+        0.9359999999999999,
+        0.7150000000000001
+       ],
+       "color": "#f4ead0"
+      },
+      {
+       "shape": "box",
+       "pos": [
+        -3.9749999999999996,
+        3.6864999999999997,
+        -2.88
+       ],
+       "size": [
+        0.41600000000000004,
+        0.26,
+        0.338
+       ],
+       "color": "#7a3e22",
+       "rotY": 20
+      },
+      {
+       "shape": "box",
+       "pos": [
+        -4.586,
+        3.53,
+        -3.1
+       ],
+       "size": [
+        0.39,
+        0.26,
+        0.312
+       ],
+       "color": "#8a4a28",
+       "rotY": -15
+      },
+      {
+       "shape": "box",
+       "pos": [
+        -4.28,
+        3.734,
+        -3.05
+       ],
+       "size": [
+        0.36400000000000005,
+        0.23399999999999999,
+        0.312
+       ],
+       "color": "#6a3418",
+       "rotY": 40
+      }
+     ]
+    },
+    {
+     "type": "steam",
+     "pos": [
+      -6.3,
+      4.0,
+      -3.0
+     ],
+     "count": 24,
+     "spread": 2.0,
+     "rise": 0.03,
+     "size": 0.4,
+     "opacity": 0.3
+    }
+   ],
+   "sfx": [
+    {
+     "type": "transition",
+     "at": 0,
+     "gain": -4
+    },
+    {
+     "type": "pop_c",
+     "word": 202,
+     "gain": -2
+    }
+   ],
+   "shadow": {
+    "focus": [
+     -6,
+     2,
+     -4
+    ],
+    "extent": 14
+   },
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#f2ebe2",
+      "ground": "#8a7a6a",
+      "intensity": 2.0
+     },
+     "key": {
+      "color": "#fff4e2",
+      "intensity": 1.9,
+      "from": [
+       0.5,
+       0.8,
+       0.7
+      ],
+      "shadow": true
+     }
+    }
+   },
+   "motionBlur": "off"
+  },
+  {
+   "id": "44_cousin_cousin",
+   "cue": 204,
+   "set": "kurdTown",
+   "look": "BRIGHT_TOWN",
+   "actors": [
+    {
+     "character": "onkel",
+     "pos": [
+      -10.4,
+      19.2
+     ],
+     "yaw": 90,
+     "faces": [
+      {
+       "f": 0,
+       "v": "laugh"
+      },
+      {
+       "word": 207,
+       "v": "bigHappy"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "cheerLoop",
+       "at": 0
+      }
+     ],
+     "scale": 1.45
+    },
+    {
+     "character": "erzaehlerBart",
+     "pos": [
+      -6.0,
+      19.4
+     ],
+     "yaw": -90,
+     "faces": [
+      {
+       "f": 0,
+       "v": "hollowShock"
+      },
+      {
+       "word": 209,
+       "v": "nervous"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 47,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       -1.0,
+       6.6,
+       26
+      ],
+      "target": [
+       -8.2,
+       4.8,
+       19.3
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       -2.296,
+       6.276,
+       24.794
+      ],
+      "target": [
+       -8.2,
+       4.8,
+       19.3
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "setParams": {
+    "teahouse": {
+     "side": "left",
+     "tables": 2
+    }
+   },
+   "crowds": [
+    {
+     "palette": "kurd",
+     "count": 20,
+     "area": [
+      -6,
+      -30,
+      14,
+      4
+     ],
+     "facing": 270,
+     "seed": 41,
+     "beards": 0.55,
+     "mood": "cheer",
+     "cheer": 0.4
+    }
+   ],
+   "sfx": [
+    {
+     "type": "pop_b",
+     "word": 207,
+     "gain": -2
+    },
+    {
+     "type": "pop_soft",
+     "word": 210,
+     "gain": -2
+    }
+   ],
+   "shadow": {
+    "focus": [
+     -8,
+     0,
+     18
+    ],
+    "extent": 20
+   },
+   "motionBlur": "off"
+  },
+  {
+   "id": "45_ganze_zeit",
+   "cue": 211,
+   "set": "kurdTown",
+   "look": "BRIGHT_TOWN",
+   "actors": [
+    {
+     "character": "erzaehlerBart",
+     "pos": [
+      -6.0,
+      19.4
+     ],
+     "yaw": -90,
+     "faces": [
+      {
+       "f": 0,
+       "v": "hollowShock"
+      },
+      {
+       "word": 215,
+       "v": "worried"
+      },
+      {
+       "word": 216,
+       "v": "bigHappy"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 40,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       -13.8,
+       4.9,
+       18.2
+      ],
+      "target": [
+       -6.0,
+       3.5500000000000003,
+       19.4
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       -13.176,
+       4.792,
+       18.296
+      ],
+      "target": [
+       -6.0,
+       3.5500000000000003,
+       19.4
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "setParams": {
+    "teahouse": {
+     "side": "left",
+     "tables": 2
+    }
+   },
+   "crowds": [
+    {
+     "palette": "kurd",
+     "count": 24,
+     "area": [
+      -6,
+      -30,
+      14,
+      10
+     ],
+     "facing": 270,
+     "seed": 42,
+     "beards": 0.55,
+     "mood": "cheer",
+     "cheer": 0.5
+    }
+   ],
+   "sfx": [
+    {
+     "type": "bell_pop",
+     "word": 216
+    }
+   ],
+   "shadow": {
+    "focus": [
+     -6,
+     0,
+     19
+    ],
+    "extent": 14
+   },
+   "motionBlur": "off"
+  },
+  {
+   "id": "46_keiner",
+   "cue": 217,
+   "set": "kurdTown",
+   "look": "BRIGHT_TOWN",
+   "actors": [
+    {
+     "character": "erzaehlerBart",
+     "pos": [
+      -6.0,
+      19.4
+     ],
+     "yaw": 0,
+     "faces": [
+      {
+       "f": 0,
+       "v": "deadpan"
+      },
+      {
+       "word": 221,
+       "v": "blank"
+      }
+     ],
+     "talk": [
+      217,
+      221
+     ]
+    },
+    {
+     "character": "onkel",
+     "pos": [
+      -10.4,
+      15.6
+     ],
+     "yaw": 30,
+     "faces": [
+      {
+       "f": 0,
+       "v": "smug"
+      },
+      {
+       "f": 20,
+       "v": "happyArcs"
+      }
+     ],
+     "scale": 1.45,
+     "look": [
+      0.04,
+      0
+     ]
+    },
+    {
+     "character": "leyla",
+     "pos": [
+      -2.4,
+      15.4
+     ],
+     "yaw": -30,
+     "faces": [
+      {
+       "f": 0,
+       "v": "smug"
+      },
+      {
+       "f": 14,
+       "v": "happyArcs"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "shrugOut",
+       "at": 10
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 44,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       -5.6,
+       5.6,
+       29.5
+      ],
+      "target": [
+       -6.0,
+       4.6,
+       19.4
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       -5.648,
+       5.48,
+       28.288
+      ],
+      "target": [
+       -6.0,
+       4.6,
+       19.4
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "setParams": {
+    "teahouse": {
+     "side": "left",
+     "tables": 2
+    }
+   },
+   "sfx": [
+    {
+     "type": "click",
+     "word": 221,
+     "gain": -3
+    }
+   ],
+   "shadow": {
+    "focus": [
+     -6,
+     0,
+     17
+    ],
+    "extent": 16
+   },
+   "motionBlur": "off"
+  },
+  {
+   "id": "47_tausend",
+   "cue": 222,
+   "set": "kurdTown",
+   "look": "BRIGHT_TOWN",
+   "actors": [
+    {
+     "character": "erzaehlerBart",
+     "pos": [
+      0,
+      4
+     ],
+     "yaw": 0,
+     "faces": [
+      {
+       "f": 0,
+       "v": "hollowShock"
+      },
+      {
+       "word": 226,
+       "v": "bigHappy"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "wave",
+       "word": 226
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 50,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       0,
+       9,
+       18
+      ],
+      "target": [
+       0,
+       3,
+       -6
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       0,
+       26,
+       30
+      ],
+      "target": [
+       0,
+       2,
+       -30
+      ],
+      "ease": "easeOutQuad"
+     }
+    ]
+   },
+   "setParams": {
+    "teahouse": {
+     "side": "left",
+     "tables": 2
+    }
+   },
+   "crowds": [
+    {
+     "palette": "kurd",
+     "count": 160,
+     "area": [
+      -15,
+      -110,
+      15,
+      -4
+     ],
+     "facing": 0,
+     "seed": 43,
+     "beards": 0.55,
+     "mood": "cheer",
+     "cheer": 0.7
+    }
+   ],
+   "sfx": [
+    {
+     "type": "crowd_cheer",
+     "word": 225,
+     "gain": -10
+    },
+    {
+     "type": "money",
+     "word": 226,
+     "gain": -6
+    }
+   ],
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     -40
+    ],
+    "extent": 70
+   },
+   "motionBlur": "off"
+  },
+  {
+   "id": "48_tanzt",
+   "cue": 227,
+   "set": "kurdTown",
+   "look": "BRIGHT_TOWN",
+   "actors": [
+    {
+     "character": "tanzA",
+     "pos": [
+      -11.2,
+      -22
+     ],
+     "yaw": 0,
+     "faces": [
+      {
+       "f": 0,
+       "v": "happyArcs"
+      },
+      {
+       "f": 12,
+       "v": "bigHappy"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "govend",
+       "at": 0
+      }
+     ],
+     "to": [
+      -8.7,
+      -22
+     ]
+    },
+    {
+     "character": "erzaehlerBart",
+     "pos": [
+      -5.6,
+      -22
+     ],
+     "yaw": 0,
+     "faces": [
+      {
+       "f": 0,
+       "v": "happyArcs"
+      },
+      {
+       "f": 15,
+       "v": "bigHappy"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "govend",
+       "at": -2
+      }
+     ],
+     "to": [
+      -3.0999999999999996,
+      -22
+     ]
+    },
+    {
+     "character": "onkel",
+     "pos": [
+      0.0,
+      -22
+     ],
+     "yaw": 0,
+     "faces": [
+      {
+       "f": 0,
+       "v": "happyArcs"
+      },
+      {
+       "f": 18,
+       "v": "bigHappy"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "govend",
+       "at": -4
+      }
+     ],
+     "to": [
+      2.5,
+      -22
+     ]
+    },
+    {
+     "character": "leyla",
+     "pos": [
+      5.599999999999998,
+      -22
+     ],
+     "yaw": 0,
+     "faces": [
+      {
+       "f": 0,
+       "v": "happyArcs"
+      },
+      {
+       "f": 21,
+       "v": "bigHappy"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "govend",
+       "at": -6
+      }
+     ],
+     "to": [
+      8.099999999999998,
+      -22
+     ]
+    },
+    {
+     "character": "tanzD",
+     "pos": [
+      11.2,
+      -22
+     ],
+     "yaw": 0,
+     "faces": [
+      {
+       "f": 0,
+       "v": "happyArcs"
+      },
+      {
+       "f": 24,
+       "v": "bigHappy"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "govend",
+       "at": -8
+      }
+     ],
+     "to": [
+      13.7,
+      -22
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 47,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       -1,
+       6.8,
+       -4
+      ],
+      "target": [
+       -5.6,
+       4.4,
+       -22
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       -1.736,
+       6.416,
+       -6.88
+      ],
+      "target": [
+       -5.6,
+       4.4,
+       -22
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "setParams": {
+    "wedding": {
+     "z0": -6,
+     "z1": -60
+    }
+   },
+   "crowds": [
+    {
+     "palette": "kurd",
+     "count": 60,
+     "area": [
+      -15,
+      -58,
+      15,
+      -32
+     ],
+     "facing": 0,
+     "seed": 44,
+     "beards": 0.55,
+     "mood": "cheer",
+     "cheer": 0.6
+    }
+   ],
+   "sfx": [
+    {
+     "type": "transition",
+     "at": 0,
+     "gain": -5
+    }
+   ],
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     -24
+    ],
+    "extent": 30
+   },
+   "motionBlur": "off"
+  },
+  {
+   "id": "49_dreimal",
+   "cue": 231,
+   "set": "kitchen",
+   "look": "INTERIOR_NEUTRAL",
+   "actors": [
+    {
+     "character": "erzaehlerBart",
+     "pos": [
+      -6.3,
+      -6.0
+     ],
+     "yaw": 0,
+     "faces": [
+      {
+       "f": 0,
+       "v": "bigHappy"
+      },
+      {
+       "word": 235,
+       "v": "happyArcs"
+      }
+     ]
+    },
+    {
+     "character": "leyla",
+     "pos": [
+      -10.2,
+      -6.0
+     ],
+     "yaw": 15,
+     "faces": [
+      {
+       "f": 0,
+       "v": "happyArcs"
+      },
+      {
+       "word": 233,
+       "v": "bigHappy"
+      }
+     ]
+    },
+    {
+     "character": "onkel",
+     "pos": [
+      -2.0,
+      -6.4
+     ],
+     "yaw": -15,
+     "faces": [
+      {
+       "f": 0,
+       "v": "laugh"
+      },
+      {
+       "word": 236,
+       "v": "bigHappy"
+      }
+     ],
+     "scale": 1.3
+    }
+   ],
+   "camera": {
+    "fov": 47,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       -6.2,
+       6.4,
+       9.0
+      ],
+      "target": [
+       -6.3,
+       4.1,
+       -4.5
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       -6.216,
+       6.032,
+       6.84
+      ],
+      "target": [
+       -6.3,
+       4.1,
+       -4.5
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "setParams": {
+    "chairs": [],
+    "table": {
+     "x": -6.3,
+     "z": -3.0,
+     "yaw": 0,
+     "length": 12,
+     "width": 2.6,
+     "height": 2.9
+    }
+   },
+   "vfx": [
+    {
+     "type": "props",
+     "items": [
+      {
+       "shape": "cyl",
+       "pos": [
+        -8.0,
+        3.07,
+        -3.0
+       ],
+       "size": [
+        0.95,
+        0.12,
+        0.85
+       ],
+       "color": "#f6f4ee",
+       "rough": 0.4,
+       "appear": 2
+      },
+      {
+       "shape": "dome",
+       "pos": [
+        -8.0,
+        3.12,
+        -3.0
+       ],
+       "size": [
+        0.72,
+        0.55
+       ],
+       "color": "#f4ead0",
+       "appear": 2
+      },
+      {
+       "shape": "box",
+       "pos": [
+        -7.75,
+        3.55,
+        -2.88
+       ],
+       "size": [
+        0.32,
+        0.2,
+        0.26
+       ],
+       "color": "#7a3e22",
+       "rotY": 20,
+       "appear": 2
+      },
+      {
+       "shape": "box",
+       "pos": [
+        -8.22,
+        3.5,
+        -3.1
+       ],
+       "size": [
+        0.3,
+        0.2,
+        0.24
+       ],
+       "color": "#8a4a28",
+       "rotY": -15,
+       "appear": 2
+      },
+      {
+       "shape": "box",
+       "pos": [
+        -7.98,
+        3.68,
+        -3.05
+       ],
+       "size": [
+        0.28,
+        0.18,
+        0.24
+       ],
+       "color": "#6a3418",
+       "rotY": 40,
+       "appear": 2
+      },
+      {
+       "shape": "cyl",
+       "pos": [
+        -6.3,
+        3.07,
+        -3.0
+       ],
+       "size": [
+        1.14,
+        0.12,
+        1.02
+       ],
+       "color": "#f6f4ee",
+       "rough": 0.4,
+       "appear": 19
+      },
+      {
+       "shape": "dome",
+       "pos": [
+        -6.3,
+        3.12,
+        -3.0
+       ],
+       "size": [
+        0.864,
+        0.66
+       ],
+       "color": "#f4ead0",
+       "appear": 19
+      },
+      {
+       "shape": "box",
+       "pos": [
+        -6.0,
+        3.6765,
+        -2.88
+       ],
+       "size": [
+        0.384,
+        0.24,
+        0.312
+       ],
+       "color": "#7a3e22",
+       "rotY": 20,
+       "appear": 19
+      },
+      {
+       "shape": "box",
+       "pos": [
+        -6.564,
+        3.52,
+        -3.1
+       ],
+       "size": [
+        0.36,
+        0.24,
+        0.288
+       ],
+       "color": "#8a4a28",
+       "rotY": -15,
+       "appear": 19
+      },
+      {
+       "shape": "box",
+       "pos": [
+        -6.28,
+        3.716,
+        -3.05
+       ],
+       "size": [
+        0.336,
+        0.216,
+        0.288
+       ],
+       "color": "#6a3418",
+       "rotY": 40,
+       "appear": 19
+      },
+      {
+       "shape": "cyl",
+       "pos": [
+        -4.4,
+        3.07,
+        -3.0
+       ],
+       "size": [
+        0.95,
+        0.12,
+        0.85
+       ],
+       "color": "#f6f4ee",
+       "rough": 0.4,
+       "appear": 24
+      },
+      {
+       "shape": "dome",
+       "pos": [
+        -4.4,
+        3.12,
+        -3.0
+       ],
+       "size": [
+        0.72,
+        0.55
+       ],
+       "color": "#f4ead0",
+       "appear": 24
+      },
+      {
+       "shape": "box",
+       "pos": [
+        -4.15,
+        3.55,
+        -2.88
+       ],
+       "size": [
+        0.32,
+        0.2,
+        0.26
+       ],
+       "color": "#7a3e22",
+       "rotY": 20,
+       "appear": 24
+      },
+      {
+       "shape": "box",
+       "pos": [
+        -4.62,
+        3.5,
+        -3.1
+       ],
+       "size": [
+        0.3,
+        0.2,
+        0.24
+       ],
+       "color": "#8a4a28",
+       "rotY": -15,
+       "appear": 24
+      },
+      {
+       "shape": "box",
+       "pos": [
+        -4.380000000000001,
+        3.68,
+        -3.05
+       ],
+       "size": [
+        0.28,
+        0.18,
+        0.24
+       ],
+       "color": "#6a3418",
+       "rotY": 40,
+       "appear": 24
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "type": "transition",
+     "at": 0,
+     "gain": -5
+    },
+    {
+     "type": "bell_pop",
+     "word": 232,
+     "gain": -2
+    },
+    {
+     "type": "pop_soft_in",
+     "word": 233,
+     "gain": -2
+    },
+    {
+     "type": "pop_c",
+     "word": 234,
+     "gain": -2
+    }
+   ],
+   "shadow": {
+    "focus": [
+     -6,
+     2,
+     -4
+    ],
+    "extent": 14
+   },
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#fff6e8",
+      "ground": "#9a8a7a",
+      "intensity": 2.2
+     },
+     "key": {
+      "color": "#ffffff",
+      "intensity": 2.2,
+      "from": [
+       0.3,
+       0.9,
+       0.6
+      ],
+      "shadow": true
+     }
+    }
+   },
+   "motionBlur": "off"
+  },
+  {
+   "id": "50_bart",
+   "cue": 238,
+   "set": "kurdTown",
+   "look": "BRIGHT_TOWN",
+   "actors": [
+    {
+     "character": "erzaehlerBart",
+     "pos": [
+      -2.2,
+      0
+     ],
+     "yaw": 15,
+     "faces": [
+      {
+       "f": 0,
+       "v": "smug"
+      },
+      {
+       "word": 243,
+       "v": "nervous"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "strokeBeard",
+       "word": 240
+      }
+     ]
+    },
+    {
+     "character": "nachbar",
+     "pos": [
+      2.2,
+      0
+     ],
+     "yaw": -20,
+     "faces": [
+      {
+       "f": 0,
+       "v": "smug"
+      },
+      {
+       "word": 242,
+       "v": "laugh"
+      }
+     ],
+     "scale": 0.85,
+     "look": [
+      -0.04,
+      0
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 47,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       0,
+       5.2,
+       11
+      ],
+      "target": [
+       0,
+       4.2,
+       0
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       0.0,
+       5.02,
+       9.02
+      ],
+      "target": [
+       0,
+       4.2,
+       0
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "crowds": [
+    {
+     "palette": "kurd",
+     "count": 23,
+     "area": [
+      -16,
+      -90,
+      -9.5,
+      -14
+     ],
+     "facing": 90,
+     "seed": 45,
+     "beards": 0.55,
+     "mood": "calm",
+     "walk": 0.4,
+     "bothWays": true,
+     "walkDir": 0
+    },
+    {
+     "palette": "kurd",
+     "count": 23,
+     "area": [
+      9.5,
+      -90,
+      16,
+      -14
+     ],
+     "facing": -90,
+     "seed": 46,
+     "beards": 0.55,
+     "mood": "calm",
+     "walk": 0.4,
+     "bothWays": true,
+     "walkDir": 0
+    }
+   ],
+   "sfx": [
+    {
+     "type": "transition",
+     "at": 0,
+     "gain": -5
+    },
+    {
+     "type": "pop_b",
+     "word": 243,
+     "gain": -2
+    }
+   ],
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     0
+    ],
+    "extent": 40
+   },
+   "motionBlur": "off"
+  },
+  {
+   "id": "51_welches_land",
+   "cue": 244,
+   "set": "kurdTown",
+   "look": "BRIGHT_TOWN",
+   "actors": [
+    {
+     "character": "erzaehlerBart",
+     "pos": [
+      -6.0,
+      21
+     ],
+     "yaw": 0,
+     "faces": [
+      {
+       "f": 0,
+       "v": "bigHappy"
+      },
+      {
+       "word": 248,
+       "v": "happyArcs"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "wave",
+       "word": 245
+      }
+     ]
+    },
+    {
+     "character": "onkel",
+     "pos": [
+      -10.8,
+      19.5
+     ],
+     "yaw": 20,
+     "faces": [
+      {
+       "f": 0,
+       "v": "laugh"
+      },
+      {
+       "word": 247,
+       "v": "bigHappy"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "wave",
+       "word": 244
+      }
+     ],
+     "scale": 1.45
+    },
+    {
+     "character": "nachbar",
+     "pos": [
+      -2.2,
+      20
+     ],
+     "yaw": -20,
+     "faces": [
+      {
+       "f": 0,
+       "v": "happyArcs"
+      }
+     ],
+     "scale": 0.85
+    }
+   ],
+   "camera": {
+    "fov": 47,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       -6,
+       6.6,
+       36
+      ],
+      "target": [
+       -6.6,
+       5.0,
+       19
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       -6.12,
+       6.28,
+       32.6
+      ],
+      "target": [
+       -6.6,
+       5.0,
+       19
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "setParams": {
+    "teahouse": {
+     "side": "left",
+     "tables": 2
+    }
+   },
+   "sfx": [
+    {
+     "type": "riser_burst",
+     "word": 245,
+     "gain": -8
+    },
+    {
+     "type": "pop_soft",
+     "word": 249,
+     "gain": -2
+    }
+   ],
+   "shadow": {
+    "focus": [
+     -7,
+     0,
+     18
+    ],
+    "extent": 20
+   },
+   "motionBlur": "off"
+  }
+ ]
+}
